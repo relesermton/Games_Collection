@@ -1,0 +1,33 @@
+# 0451 — Festival Divertido (Game Maker 8.1 Game)
+
+> Free game catalog entry. Metadata only — no game files are bundled here.
+
+## Details
+
+| Field | Value |
+|---|---|
+| Title | Festival Divertido (Game Maker 8.1 Game) |
+| Creator | Johntapes32 |
+| Released | 2026 |
+| Genre | Video game |
+| License | CC BY-NC-ND |
+| Source | https://archive.org/details/festival-divertido-game-maker-8.1-game |
+| Catalog source | Internet Archive |
+
+## Notes
+
+License URL: https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+## Credits
+
+All rights and credit for this game belong to **Johntapes32** and its
+contributors. The game is listed here under the license **CC BY-NC-ND**.
+Verify the license at the source before reuse:
+
+- Source page: https://archive.org/details/festival-divertido-game-maker-8.1-game
+
+This catalog entry was assembled from public metadata provided by Wikipedia and
+Wikidata (Wikimedia), the Internet Archive, and GitHub. See [CREDITS.md](../CREDITS.md)
+for full source attribution.
+
+[← Back to catalog](../CATALOG.md)

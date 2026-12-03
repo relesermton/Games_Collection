@@ -1,0 +1,3912 @@
+[
+  {
+    "title": "Osu",
+    "creator": "ppy",
+    "year": "2014",
+    "genre": "rhythm is just a *click* away!",
+    "license": "MIT",
+    "source": "https://github.com/ppy/osu",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "rhythm is just a *click* away!"
+  },
+  {
+    "title": "2048",
+    "creator": "gabrielecirulli",
+    "year": "2014",
+    "genre": "The source code for 2048",
+    "license": "MIT",
+    "source": "https://github.com/gabrielecirulli/2048",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The source code for 2048"
+  },
+  {
+    "title": "Craft",
+    "creator": "fogleman",
+    "year": "2013",
+    "genre": "A simple Minecraft clone written in C using modern OpenGL (shaders).",
+    "license": "MIT",
+    "source": "https://github.com/fogleman/Craft",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A simple Minecraft clone written in C using modern OpenGL (shaders)."
+  },
+  {
+    "title": "Warriorjs",
+    "creator": "olistic",
+    "year": "2015",
+    "genre": "🏰 An exciting game of programming and Artificial Intelligence",
+    "license": "MIT",
+    "source": "https://github.com/olistic/warriorjs",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🏰 An exciting game of programming and Artificial Intelligence"
+  },
+  {
+    "title": "Totk Pc Recomp",
+    "creator": "valentderah",
+    "year": "2026",
+    "genre": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+    "license": "MIT",
+    "source": "https://github.com/valentderah/totk-pc-recomp",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included."
+  },
+  {
+    "title": "Flexboxfroggy",
+    "creator": "thomaspark",
+    "year": "2015",
+    "genre": "A game for learning CSS flexbox 🐸",
+    "license": "MIT",
+    "source": "https://github.com/thomaspark/flexboxfroggy",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A game for learning CSS flexbox 🐸"
+  },
+  {
+    "title": "Deeplearningflappybird",
+    "creator": "yenchenlin",
+    "year": "2016",
+    "genre": "Flappy Bird hack using Deep Reinforcement Learning (Deep Q-learning).",
+    "license": "MIT",
+    "source": "https://github.com/yenchenlin/DeepLearningFlappyBird",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Flappy Bird hack using Deep Reinforcement Learning (Deep Q-learning)."
+  },
+  {
+    "title": "Gamedevmind",
+    "creator": "gonglei007",
+    "year": "2022",
+    "genre": "最全面的游戏开发技术图谱(Game Development Map)。帮助游戏开发者们在已知问题上节省时间，省出更多的精力投入到更有创造性的工作中去。",
+    "license": "MIT",
+    "source": "https://github.com/gonglei007/GameDevMind",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "最全面的游戏开发技术图谱(Game Development Map)。帮助游戏开发者们在已知问题上节省时间，省出更多的精力投入到更有创造性的工作中去。"
+  },
+  {
+    "title": "Server Survival",
+    "creator": "pshenok",
+    "year": "2025",
+    "genre": "Tower defense game that teaches cloud architecture. Build infrastructure, survive traffic, learn scaling.",
+    "license": "MIT",
+    "source": "https://github.com/pshenok/server-survival",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Tower defense game that teaches cloud architecture. Build infrastructure, survive traffic, learn scaling."
+  },
+  {
+    "title": "Dialogic",
+    "creator": "dialogic-godot",
+    "year": "2020",
+    "genre": "💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game!",
+    "license": "MIT",
+    "source": "https://github.com/dialogic-godot/dialogic",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game!"
+  },
+  {
+    "title": "Hilo",
+    "creator": "hiloteam",
+    "year": "2015",
+    "genre": "A Cross-end HTML5 Game development solution",
+    "license": "MIT",
+    "source": "https://github.com/hiloteam/Hilo",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Cross-end HTML5 Game development solution"
+  },
+  {
+    "title": "Tmodloader",
+    "creator": "tModLoader",
+    "year": "2015",
+    "genre": "A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations",
+    "license": "MIT",
+    "source": "https://github.com/tModLoader/tModLoader",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations"
+  },
+  {
+    "title": "Gameboy.Live",
+    "creator": "HFO4",
+    "year": "2019",
+    "genre": "🕹️ A basic gameboy emulator with terminal \"Cloud Gaming\" support",
+    "license": "MIT",
+    "source": "https://github.com/HFO4/gameboy.live",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🕹️ A basic gameboy emulator with terminal \"Cloud Gaming\" support"
+  },
+  {
+    "title": "Luban",
+    "creator": "focus-creative-games",
+    "year": "2020",
+    "genre": "luban是一个强大、易用、优雅、稳定的游戏配置解决方案。luban is a powerful, easy-to-use, elegant and stable game configuration solution.",
+    "license": "MIT",
+    "source": "https://github.com/focus-creative-games/luban",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "luban是一个强大、易用、优雅、稳定的游戏配置解决方案。luban is a powerful, easy-to-use, elegant and stable game configuration solution."
+  },
+  {
+    "title": "Space Station 14",
+    "creator": "space-wizards",
+    "year": "2017",
+    "genre": "A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.",
+    "license": "MIT",
+    "source": "https://github.com/space-wizards/space-station-14",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13."
+  },
+  {
+    "title": "Facepunch.Steamworks",
+    "creator": "Facepunch",
+    "year": "2016",
+    "genre": "Another fucking c# Steamworks implementation",
+    "license": "MIT",
+    "source": "https://github.com/Facepunch/Facepunch.Steamworks",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Another fucking c# Steamworks implementation"
+  },
+  {
+    "title": "Rlcard",
+    "creator": "datamllab",
+    "year": "2019",
+    "genre": "Reinforcement Learning / AI Bots in Card (Poker) Games - Blackjack, Leduc, Texas, DouDizhu, Mahjong, UNO.",
+    "license": "MIT",
+    "source": "https://github.com/datamllab/rlcard",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Reinforcement Learning / AI Bots in Card (Poker) Games - Blackjack, Leduc, Texas, DouDizhu, Mahjong, UNO."
+  },
+  {
+    "title": "Gridgarden",
+    "creator": "thomaspark",
+    "year": "2017",
+    "genre": "A game for learning CSS grid layout 🥕",
+    "license": "MIT",
+    "source": "https://github.com/thomaspark/gridgarden",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A game for learning CSS grid layout 🥕"
+  },
+  {
+    "title": "Isocity",
+    "creator": "victorqribeiro",
+    "year": "2019",
+    "genre": "A isometric city builder in JavaScript",
+    "license": "MIT",
+    "source": "https://github.com/victorqribeiro/isocity",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A isometric city builder in JavaScript"
+  },
+  {
+    "title": "Sandspiel",
+    "creator": "MaxBittker",
+    "year": "2018",
+    "genre": "Creative cellular automata browser game",
+    "license": "MIT",
+    "source": "https://github.com/MaxBittker/sandspiel",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Creative cellular automata browser game"
+  },
+  {
+    "title": "Godot Open Rpg",
+    "creator": "gdquest-demos",
+    "year": "2018",
+    "genre": "Learn to create turn-based combat with this Open Source RPG demo ⚔",
+    "license": "MIT",
+    "source": "https://github.com/gdquest-demos/godot-open-rpg",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Learn to create turn-based combat with this Open Source RPG demo ⚔"
+  },
+  {
+    "title": "Neversink Filter",
+    "creator": "NeverSinkDev",
+    "year": "2016",
+    "genre": "This is a lootfilter for the game \"Path of Exile\". It hides low value items, uses a markup-scheme and sounds to highlight expensive gear and is based on economy data mining.",
+    "license": "MIT",
+    "source": "https://github.com/NeverSinkDev/NeverSink-Filter",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "This is a lootfilter for the game \"Path of Exile\". It hides low value items, uses a markup-scheme and sounds to highlight expensive gear and is based on economy data mining."
+  },
+  {
+    "title": "Sshtron",
+    "creator": "zachlatta",
+    "year": "2016",
+    "genre": "$ ssh sshtron.zachlatta.com",
+    "license": "MIT",
+    "source": "https://github.com/zachlatta/sshtron",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "$ ssh sshtron.zachlatta.com"
+  },
+  {
+    "title": "Awk Raycaster",
+    "creator": "TheMozg",
+    "year": "2016",
+    "genre": "Pseudo-3D shooter written completely in gawk using raycasting technique",
+    "license": "MIT",
+    "source": "https://github.com/TheMozg/awk-raycaster",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Pseudo-3D shooter written completely in gawk using raycasting technique"
+  },
+  {
+    "title": "Effekseer",
+    "creator": "effekseer",
+    "year": "2013",
+    "genre": "Video game",
+    "license": "MIT",
+    "source": "https://github.com/effekseer/Effekseer",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": ""
+  },
+  {
+    "title": "2048.Cpp",
+    "creator": "plibither8",
+    "year": "2018",
+    "genre": "🎮 Fully featured terminal version of the game \"2048\" written in C++",
+    "license": "MIT",
+    "source": "https://github.com/plibither8/2048.cpp",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🎮 Fully featured terminal version of the game \"2048\" written in C++"
+  },
+  {
+    "title": "Cube Composer",
+    "creator": "sharkdp",
+    "year": "2015",
+    "genre": "A puzzle game inspired by functional programming",
+    "license": "MIT",
+    "source": "https://github.com/sharkdp/cube-composer",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A puzzle game inspired by functional programming"
+  },
+  {
+    "title": "Snkrx",
+    "creator": "a327ex",
+    "year": "2021",
+    "genre": "A replayable arcade shooter where you control a snake of heroes.",
+    "license": "MIT",
+    "source": "https://github.com/a327ex/SNKRX",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A replayable arcade shooter where you control a snake of heroes."
+  },
+  {
+    "title": "Openloco",
+    "creator": "OpenLoco",
+    "year": "2018",
+    "genre": "An open source re-implementation of Chris Sawyer's Locomotion",
+    "license": "MIT",
+    "source": "https://github.com/OpenLoco/OpenLoco",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open source re-implementation of Chris Sawyer's Locomotion"
+  },
+  {
+    "title": "Canvas Test",
+    "creator": "whxaxes",
+    "year": "2015",
+    "genre": "🎮  happy canvas",
+    "license": "MIT",
+    "source": "https://github.com/whxaxes/canvas-test",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🎮  happy canvas"
+  },
+  {
+    "title": "Open Golf",
+    "creator": "mgerdes",
+    "year": "2020",
+    "genre": "A cross-platform minigolf game written in C.",
+    "license": "MIT",
+    "source": "https://github.com/mgerdes/Open-Golf",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A cross-platform minigolf game written in C."
+  },
+  {
+    "title": "Easystarjs",
+    "creator": "prettymuchbryce",
+    "year": "2012",
+    "genre": "An asynchronous A* pathfinding API written in Javascript.",
+    "license": "MIT",
+    "source": "https://github.com/prettymuchbryce/easystarjs",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An asynchronous A* pathfinding API written in Javascript."
+  },
+  {
+    "title": "Gocraft",
+    "creator": "icexin",
+    "year": "2018",
+    "genre": "A Minecraft like game written in go",
+    "license": "MIT",
+    "source": "https://github.com/icexin/gocraft",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Minecraft like game written in go"
+  },
+  {
+    "title": "Battle City",
+    "creator": "feichao93",
+    "year": "2017",
+    "genre": "🎮 Battle city remake built with react.",
+    "license": "MIT",
+    "source": "https://github.com/feichao93/battle-city",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🎮 Battle city remake built with react."
+  },
+  {
+    "title": "Mort",
+    "creator": "kmonkeyhead",
+    "year": "2016",
+    "genre": "MORT 번역기 프로젝트 - Real-time game translator with OCR",
+    "license": "MIT",
+    "source": "https://github.com/kmonkeyhead/MORT",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "MORT 번역기 프로젝트 - Real-time game translator with OCR"
+  },
+  {
+    "title": "Tabtoy",
+    "creator": "davyxu",
+    "year": "2016",
+    "genre": "高性能表格数据导出器",
+    "license": "MIT",
+    "source": "https://github.com/davyxu/tabtoy",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "高性能表格数据导出器"
+  },
+  {
+    "title": "Aurora",
+    "creator": "antonpup",
+    "year": "2016",
+    "genre": "Unified lighting effects across multiple brands and various games.",
+    "license": "MIT",
+    "source": "https://github.com/antonpup/Aurora",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Unified lighting effects across multiple brands and various games."
+  },
+  {
+    "title": "Snake",
+    "creator": "chynl",
+    "year": "2016",
+    "genre": "Playing the game of snake with AI.",
+    "license": "MIT",
+    "source": "https://github.com/chynl/snake",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Playing the game of snake with AI."
+  },
+  {
+    "title": "Dlsstweaks",
+    "creator": "emoose",
+    "year": "2023",
+    "genre": "Tweak DLL for NVIDIA DLSS, force DLAA on DLSS-supported titles, tweak scaling ratios & DLSS 3.1 presets, override DLSS versions without overwriting game files.",
+    "license": "MIT",
+    "source": "https://github.com/emoose/DLSSTweaks",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Tweak DLL for NVIDIA DLSS, force DLAA on DLSS-supported titles, tweak scaling ratios & DLSS 3.1 presets, override DLSS versions without overwriting game files."
+  },
+  {
+    "title": "Vimmaster",
+    "creator": "renzorlive",
+    "year": "2025",
+    "genre": "VIM Master: in-browser game that teaches core Vim motions and editing commands through short, focused levels.",
+    "license": "MIT",
+    "source": "https://github.com/renzorlive/vimmaster",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "VIM Master: in-browser game that teaches core Vim motions and editing commands through short, focused levels."
+  },
+  {
+    "title": "Tower Game",
+    "creator": "iamkun",
+    "year": "2018",
+    "genre": "💒 HTML5 Canvas Tower Building Game 🏢🏬🏦🏯🏰",
+    "license": "MIT",
+    "source": "https://github.com/iamkun/tower_game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "💒 HTML5 Canvas Tower Building Game 🏢🏬🏦🏯🏰"
+  },
+  {
+    "title": "Gonet",
+    "creator": "bobohume",
+    "year": "2018",
+    "genre": "go分布式服务器，基于内存mmo",
+    "license": "MIT",
+    "source": "https://github.com/bobohume/gonet",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "go分布式服务器，基于内存mmo"
+  },
+  {
+    "title": "Dev Practice",
+    "creator": "alinebastos",
+    "year": "2017",
+    "genre": "Practice your skills with these ideas.",
+    "license": "MIT",
+    "source": "https://github.com/alinebastos/dev-practice",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Practice your skills with these ideas."
+  },
+  {
+    "title": "Flatris",
+    "creator": "ovidiuch",
+    "year": "2014",
+    "genre": "Fast-paced two-player web game",
+    "license": "MIT",
+    "source": "https://github.com/ovidiuch/flatris",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Fast-paced two-player web game"
+  },
+  {
+    "title": "Aitrack",
+    "creator": "AIRLegend",
+    "year": "2020",
+    "genre": "6DoF Head tracking software",
+    "license": "MIT",
+    "source": "https://github.com/AIRLegend/aitrack",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "6DoF Head tracking software"
+  },
+  {
+    "title": "Bonfire",
+    "creator": "RafaelBarbosatec",
+    "year": "2020",
+    "genre": "(RPG maker) Create RPG-style or similar games more simply with Flame.",
+    "license": "MIT",
+    "source": "https://github.com/RafaelBarbosatec/bonfire",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "(RPG maker) Create RPG-style or similar games more simply with Flame."
+  },
+  {
+    "title": "Opensoldat",
+    "creator": "opensoldat",
+    "year": "2018",
+    "genre": "OpenSoldat is a unique 2D (side-view) multiplayer action game",
+    "license": "MIT",
+    "source": "https://github.com/opensoldat/opensoldat",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "OpenSoldat is a unique 2D (side-view) multiplayer action game"
+  },
+  {
+    "title": "Handle",
+    "creator": "antfu",
+    "year": "2022",
+    "genre": "A Chinese Hanzi variation of Wordle - 汉字 Wordle",
+    "license": "MIT",
+    "source": "https://github.com/antfu/handle",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Chinese Hanzi variation of Wordle - 汉字 Wordle"
+  },
+  {
+    "title": "Godot Make Pro 2D Games",
+    "creator": "gdquest-demos",
+    "year": "2018",
+    "genre": "A-RPG demo made with Godot, MIT-licensed, from our Godot course",
+    "license": "MIT",
+    "source": "https://github.com/gdquest-demos/godot-make-pro-2d-games",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A-RPG demo made with Godot, MIT-licensed, from our Godot course"
+  },
+  {
+    "title": "Phaser Es6 Webpack",
+    "creator": "leandr0ck",
+    "year": "2016",
+    "genre": "A bootstrap project for create games with Phaser + ES6 + Webpack.",
+    "license": "MIT",
+    "source": "https://github.com/leandr0ck/phaser-es6-webpack",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A bootstrap project for create games with Phaser + ES6 + Webpack."
+  },
+  {
+    "title": "Diablerie",
+    "creator": "mofr",
+    "year": "2017",
+    "genre": "Diablo 2 reimplementation on unity",
+    "license": "MIT",
+    "source": "https://github.com/mofr/Diablerie",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Diablo 2 reimplementation on unity"
+  },
+  {
+    "title": "Pacgo",
+    "creator": "danicat",
+    "year": "2018",
+    "genre": "A Pac Man clone written in Go (with emojis!)",
+    "license": "MIT",
+    "source": "https://github.com/danicat/pacgo",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Pac Man clone written in Go (with emojis!)"
+  },
+  {
+    "title": "Cards Database",
+    "creator": "tcgdex",
+    "year": "2020",
+    "genre": "Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !",
+    "license": "MIT",
+    "source": "https://github.com/tcgdex/cards-database",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !"
+  },
+  {
+    "title": "Cloud Morph",
+    "creator": "giongto35",
+    "year": "2020",
+    "genre": "Decentralize, Self-host Cloud Gaming/Application",
+    "license": "MIT",
+    "source": "https://github.com/giongto35/cloud-morph",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Decentralize, Self-host Cloud Gaming/Application"
+  },
+  {
+    "title": "Casino Server",
+    "creator": "floatinghotpot",
+    "year": "2014",
+    "genre": ":fire: An online poker game server powered by Redis, node.js and socket.io",
+    "license": "MIT",
+    "source": "https://github.com/floatinghotpot/casino-server",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": ":fire: An online poker game server powered by Redis, node.js and socket.io"
+  },
+  {
+    "title": "Expo Crossy Road",
+    "creator": "EvanBacon",
+    "year": "2017",
+    "genre": "🐥🚙 Crossy Road game clone made in Expo (iOS, Android, web), THREE.js, Tween, React Native. 🐔",
+    "license": "MIT",
+    "source": "https://github.com/EvanBacon/Expo-Crossy-Road",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🐥🚙 Crossy Road game clone made in Expo (iOS, Android, web), THREE.js, Tween, React Native. 🐔"
+  },
+  {
+    "title": "Razzia",
+    "creator": "Ralex91",
+    "year": "2024",
+    "genre": "A self-hosted, open-source quiz platform for smaller events.",
+    "license": "MIT",
+    "source": "https://github.com/Ralex91/Razzia",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A self-hosted, open-source quiz platform for smaller events."
+  },
+  {
+    "title": "Sprig",
+    "creator": "hackclub",
+    "year": "2022",
+    "genre": "🍃 Learn to code by making games in a JavaScript web-based game editor.",
+    "license": "MIT",
+    "source": "https://github.com/hackclub/sprig",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🍃 Learn to code by making games in a JavaScript web-based game editor."
+  },
+  {
+    "title": "Bonsai",
+    "creator": "Sollimann",
+    "year": "2022",
+    "genre": "Rust implementation of behavior trees for deterministic AI (now with Python bindings)",
+    "license": "MIT",
+    "source": "https://github.com/Sollimann/bonsai",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Rust implementation of behavior trees for deterministic AI (now with Python bindings)"
+  },
+  {
+    "title": "Dsh Game Studio",
+    "creator": "ZSeven-W",
+    "year": "2026",
+    "genre": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click.",
+    "license": "MIT",
+    "source": "https://github.com/ZSeven-W/dsh-game-studio",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Describe a small game in one sentence, play it in the DeepSeek Harness sidebar, swap in AI art, and publish to GitHub Pages or Cloudflare in one click."
+  },
+  {
+    "title": "Cgame",
+    "creator": "RainbowRoad1",
+    "year": "2019",
+    "genre": "一些用C编写的小游戏, 14行贪吃蛇  22行2048  22行俄罗斯方块  25行扫雷...以及各种小玩意",
+    "license": "MIT",
+    "source": "https://github.com/RainbowRoad1/Cgame",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "一些用C编写的小游戏, 14行贪吃蛇  22行2048  22行俄罗斯方块  25行扫雷...以及各种小玩意"
+  },
+  {
+    "title": "Pygame Learning Environment",
+    "creator": "ntasfi",
+    "year": "2016",
+    "genre": "PyGame Learning Environment (PLE) -- Reinforcement Learning Environment in Python.",
+    "license": "MIT",
+    "source": "https://github.com/ntasfi/PyGame-Learning-Environment",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "PyGame Learning Environment (PLE) -- Reinforcement Learning Environment in Python."
+  },
+  {
+    "title": "Tetris Sql",
+    "creator": "nuno-faria",
+    "year": "2024",
+    "genre": "Using SQL's Turing Completeness to Build Tetris",
+    "license": "MIT",
+    "source": "https://github.com/nuno-faria/tetris-sql",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Using SQL's Turing Completeness to Build Tetris"
+  },
+  {
+    "title": "Tetris",
+    "creator": "samtay",
+    "year": "2017",
+    "genre": "A terminal interface for Tetris",
+    "license": "MIT",
+    "source": "https://github.com/samtay/tetris",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A terminal interface for Tetris"
+  },
+  {
+    "title": "Tui Apps",
+    "creator": "learnbyexample",
+    "year": "2022",
+    "genre": "Terminal User Interface (TUI) apps",
+    "license": "MIT",
+    "source": "https://github.com/learnbyexample/TUI-apps",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Terminal User Interface (TUI) apps"
+  },
+  {
+    "title": "Godot Jvm",
+    "creator": "utopia-rise",
+    "year": "2020",
+    "genre": "Godot JVM GDExtension. Support Kotlin, Java and Scala.",
+    "license": "MIT",
+    "source": "https://github.com/utopia-rise/godot-jvm",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Godot JVM GDExtension. Support Kotlin, Java and Scala."
+  },
+  {
+    "title": "Nanoserver",
+    "creator": "lonng",
+    "year": "2018",
+    "genre": "DEMO: Mahjong server base on nano(https://github.com/lonng/nano)",
+    "license": "MIT",
+    "source": "https://github.com/lonng/nanoserver",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "DEMO: Mahjong server base on nano(https://github.com/lonng/nano)"
+  },
+  {
+    "title": "Mindustry",
+    "creator": "Anuken",
+    "year": "2017",
+    "genre": "The automation tower defense RTS",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Anuken/Mindustry",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The automation tower defense RTS"
+  },
+  {
+    "title": "You Dont Need Javascript",
+    "creator": "you-dont-need",
+    "year": "2016",
+    "genre": "CSS is powerful, you can do a lot of things without JS.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/you-dont-need/You-Dont-Need-JavaScript",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "CSS is powerful, you can do a lot of things without JS."
+  },
+  {
+    "title": "Openrct2",
+    "creator": "OpenRCT2",
+    "year": "2014",
+    "genre": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
+    "license": "GPL-3.0",
+    "source": "https://github.com/OpenRCT2/OpenRCT2",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open source re-implementation of RollerCoaster Tycoon 2 🎢"
+  },
+  {
+    "title": "Compactgui",
+    "creator": "IridiumIO",
+    "year": "2017",
+    "genre": "Reduce the space taken up by games and programs on disk by using native Windows APIs",
+    "license": "GPL-3.0",
+    "source": "https://github.com/IridiumIO/CompactGUI",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Reduce the space taken up by games and programs on disk by using native Windows APIs"
+  },
+  {
+    "title": "Endless Sky",
+    "creator": "endless-sky",
+    "year": "2015",
+    "genre": "Space exploration, trading, and combat game.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/endless-sky/endless-sky",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Space exploration, trading, and combat game."
+  },
+  {
+    "title": "Veloren",
+    "creator": "veloren",
+    "year": "2018",
+    "genre": "[mirror of https://gitlab.com/veloren/veloren] An open world, open source voxel RPG inspired by Dwarf Fortress and Cube World. This repository is a mirror. Please submit all PRs an",
+    "license": "GPL-3.0",
+    "source": "https://github.com/veloren/veloren",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "[mirror of https://gitlab.com/veloren/veloren] An open world, open source voxel RPG inspired by Dwarf Fortress and Cube World. This repository is a mirror. Please submit all PRs and issues on our GitLab page."
+  },
+  {
+    "title": "Shapez.Io",
+    "creator": "tobspr-games",
+    "year": "2020",
+    "genre": "shapez is an open source base building game on Steam inspired by factorio!",
+    "license": "GPL-3.0",
+    "source": "https://github.com/tobspr-games/shapez.io",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "shapez is an open source base building game on Steam inspired by factorio!"
+  },
+  {
+    "title": "Shattered Pixel Dungeon",
+    "creator": "00-Evan",
+    "year": "2014",
+    "genre": "Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use. It's based on the sour",
+    "license": "GPL-3.0",
+    "source": "https://github.com/00-Evan/shattered-pixel-dungeon",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use. It's based on the source code of Pixel Dungeon, by Watabou."
+  },
+  {
+    "title": "The Powder Toy",
+    "creator": "The-Powder-Toy",
+    "year": "2010",
+    "genre": "Written in C++ and using SDL, The Powder Toy is a desktop version of the classic 'falling sand' physics sandbox, it simulates air pressure and velocity as well as heat.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/The-Powder-Toy/The-Powder-Toy",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Written in C++ and using SDL, The Powder Toy is a desktop version of the classic 'falling sand' physics sandbox, it simulates air pressure and velocity as well as heat."
+  },
+  {
+    "title": "Warzone2100",
+    "creator": "Warzone2100",
+    "year": "2010",
+    "genre": "Command the forces of The Project in a battle to rebuild the world after mankind has been nearly destroyed by nuclear missiles. A 100% free and open source real-time strategy game ",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Warzone2100/warzone2100",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Command the forces of The Project in a battle to rebuild the world after mankind has been nearly destroyed by nuclear missiles. A 100% free and open source real-time strategy game for Windows, macOS, Linux, BSD+"
+  },
+  {
+    "title": "Cubyz",
+    "creator": "PixelGuys",
+    "year": "2019",
+    "genre": "Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/PixelGuys/Cubyz",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects."
+  },
+  {
+    "title": "Supertux",
+    "creator": "SuperTux",
+    "year": "2013",
+    "genre": "SuperTux source code",
+    "license": "GPL-3.0",
+    "source": "https://github.com/SuperTux/supertux",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "SuperTux source code"
+  },
+  {
+    "title": "Pokete",
+    "creator": "lxgr-linux",
+    "year": "2021",
+    "genre": "A terminal based Pokemon like game",
+    "license": "GPL-3.0",
+    "source": "https://github.com/lxgr-linux/pokete",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A terminal based Pokemon like game"
+  },
+  {
+    "title": "Youre The Os",
+    "creator": "plbrault",
+    "year": "2022",
+    "genre": "A game where you are a computer's OS and you have to manage processes, memory and I/O events.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/plbrault/youre-the-os",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A game where you are a computer's OS and you have to manage processes, memory and I/O events."
+  },
+  {
+    "title": "Openxcom",
+    "creator": "OpenXcom",
+    "year": "2011",
+    "genre": "Open-source clone of the original X-Com 👽",
+    "license": "GPL-3.0",
+    "source": "https://github.com/OpenXcom/OpenXcom",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Open-source clone of the original X-Com 👽"
+  },
+  {
+    "title": "Dungeonrush",
+    "creator": "yujqiao",
+    "year": "2020",
+    "genre": "👾🐍 A opensource game inspired by Snake, written in pure C with SDL",
+    "license": "GPL-3.0",
+    "source": "https://github.com/yujqiao/DungeonRush",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "👾🐍 A opensource game inspired by Snake, written in pure C with SDL"
+  },
+  {
+    "title": "Sdlpal",
+    "creator": "sdlpal",
+    "year": "2016",
+    "genre": "SDL-based reimplementation of the classic Chinese-language RPG known as PAL.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/sdlpal/sdlpal",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "SDL-based reimplementation of the classic Chinese-language RPG known as PAL."
+  },
+  {
+    "title": "Deceive",
+    "creator": "molenzwiebel",
+    "year": "2017",
+    "genre": "🎩 Appear offline for League of Legends, VALORANT, and Legends of Runeterra.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/molenzwiebel/Deceive",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🎩 Appear offline for League of Legends, VALORANT, and Legends of Runeterra."
+  },
+  {
+    "title": "Nettygameserver",
+    "creator": "jwpttcg66",
+    "year": "2017",
+    "genre": "使用netty4.X实现的手机游戏分布式服务器,支持tcp,udp,http,websocket链接，采用protobuf自定义协议栈进行网络通信,支持rpc远程调用,使用mybatis3支持db存储分库分表，支持异步mysql存储，db保存时同步更新reids缓存。 使用ExcelToCode工程，将excel数据生成java类和json数据字典，Dict",
+    "license": "GPL-3.0",
+    "source": "https://github.com/jwpttcg66/NettyGameServer",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "使用netty4.X实现的手机游戏分布式服务器,支持tcp,udp,http,websocket链接，采用protobuf自定义协议栈进行网络通信,支持rpc远程调用,使用mybatis3支持db存储分库分表，支持异步mysql存储，db保存时同步更新reids缓存。 使用ExcelToCode工程，将excel数据生成java类和json数据字典，DictService直接读取json，减少数据字典部分代码。使用game-executor工程，增加游戏内的异步事件全局服务, 支持事件sharding,均衡的异步执行事件逻辑"
+  },
+  {
+    "title": "Egregoria",
+    "creator": "Uriopass",
+    "year": "2019",
+    "genre": "3D City Builder without a grid",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Uriopass/Egregoria",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "3D City Builder without a grid"
+  },
+  {
+    "title": "Playtranslate",
+    "creator": "dominostars",
+    "year": "2026",
+    "genre": "Real-time translation and language learning Android app for games, visual novels, manga, and any other screen text. 屏幕翻译 游戏翻译",
+    "license": "GPL-3.0",
+    "source": "https://github.com/dominostars/playtranslate",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Real-time translation and language learning Android app for games, visual novels, manga, and any other screen text. 屏幕翻译 游戏翻译"
+  },
+  {
+    "title": "Sudoku",
+    "creator": "mayerui",
+    "year": "2018",
+    "genre": "C++实现的跨平台数独游戏，命令行操作易上手，可以在开发间隙用来放松身心。数百行代码，初学者也可以轻松掌握。",
+    "license": "GPL-3.0",
+    "source": "https://github.com/mayerui/sudoku",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "C++实现的跨平台数独游戏，命令行操作易上手，可以在开发间隙用来放松身心。数百行代码，初学者也可以轻松掌握。"
+  },
+  {
+    "title": "Darkest Dungeon Unity",
+    "creator": "Reinisch",
+    "year": "2016",
+    "genre": "Darkest Dungeon port in Unity. Almost completely identical to the original. Platforms: PC/Android.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Reinisch/Darkest-Dungeon-Unity",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Darkest Dungeon port in Unity. Almost completely identical to the original. Platforms: PC/Android."
+  },
+  {
+    "title": "Gopher64",
+    "creator": "gopher64",
+    "year": "2023",
+    "genre": "Highly compatible N64 emulator",
+    "license": "GPL-3.0",
+    "source": "https://github.com/gopher64/gopher64",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Highly compatible N64 emulator"
+  },
+  {
+    "title": "Sdlpop",
+    "creator": "NagyD",
+    "year": "2015",
+    "genre": "An open-source port of Prince of Persia, based on the disassembly of the DOS version.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/NagyD/SDLPoP",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open-source port of Prince of Persia, based on the disassembly of the DOS version."
+  },
+  {
+    "title": "Colobot",
+    "creator": "colobot",
+    "year": "2012",
+    "genre": "Source code of open-source Colobot: Gold Edition project developed by Epsitec and TerranovaTeam",
+    "license": "GPL-3.0",
+    "source": "https://github.com/colobot/colobot",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Source code of open-source Colobot: Gold Edition project developed by Epsitec and TerranovaTeam"
+  },
+  {
+    "title": "Openspades",
+    "creator": "yvt",
+    "year": "2013",
+    "genre": "Compatible client of Ace of Spades 0.75",
+    "license": "GPL-3.0",
+    "source": "https://github.com/yvt/openspades",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Compatible client of Ace of Spades 0.75"
+  },
+  {
+    "title": "Chess Tui",
+    "creator": "thomas-mauran",
+    "year": "2023",
+    "genre": "Play chess in any terminal. Rust TUI, Stockfish, Lichess.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/thomas-mauran/chess-tui",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Play chess in any terminal. Rust TUI, Stockfish, Lichess."
+  },
+  {
+    "title": "Openfootmanager",
+    "creator": "openfootmanager",
+    "year": "2020",
+    "genre": "An open source soccer/football manager game",
+    "license": "GPL-3.0",
+    "source": "https://github.com/openfootmanager/openfootmanager",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open source soccer/football manager game"
+  },
+  {
+    "title": "Cytoid",
+    "creator": "Cytoid",
+    "year": "2017",
+    "genre": "A community-driven touchscreen music game.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Cytoid/Cytoid",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A community-driven touchscreen music game."
+  },
+  {
+    "title": "Arxlibertatis",
+    "creator": "arx",
+    "year": "2011",
+    "genre": "Cross-platform port of Arx Fatalis, a first-person role-playing game",
+    "license": "GPL-3.0",
+    "source": "https://github.com/arx/ArxLibertatis",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Cross-platform port of Arx Fatalis, a first-person role-playing game"
+  },
+  {
+    "title": "Openhv",
+    "creator": "OpenHV",
+    "year": "2019",
+    "genre": "An Open Source Pixelart Science-Fiction Real-Time-Strategy game",
+    "license": "GPL-3.0",
+    "source": "https://github.com/OpenHV/OpenHV",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An Open Source Pixelart Science-Fiction Real-Time-Strategy game"
+  },
+  {
+    "title": "Gameservermanager",
+    "creator": "GSManagerXZ",
+    "year": "2025",
+    "genre": "GameServerManager（简称GSManager）现代化游戏一键部署面板，专为简化游戏服务器的部署、管理和维护而设计；注重steam、MC游戏一键开服",
+    "license": "GPL-3.0",
+    "source": "https://github.com/GSManagerXZ/GameServerManager",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "GameServerManager（简称GSManager）现代化游戏一键部署面板，专为简化游戏服务器的部署、管理和维护而设计；注重steam、MC游戏一键开服"
+  },
+  {
+    "title": "Gopher360",
+    "creator": "Tylemagne",
+    "year": "2014",
+    "genre": "Gopher360 is a free zero-config app that instantly turns your Xbox 360, Xbox One, or even DualShock controller into a mouse and keyboard. Just download, run, and relax.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Tylemagne/Gopher360",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Gopher360 is a free zero-config app that instantly turns your Xbox 360, Xbox One, or even DualShock controller into a mouse and keyboard. Just download, run, and relax."
+  },
+  {
+    "title": "Pal3.Unity",
+    "creator": "0x7c13",
+    "year": "2022",
+    "genre": "The Legend of Sword and Fairy 3 (仙剑奇侠传三) & The Legend of Sword and Fairy 3 Gaiden: Wenqing Pian (仙剑奇侠传三外传：问情篇) re-implementation using C#/Unity",
+    "license": "GPL-3.0",
+    "source": "https://github.com/0x7c13/Pal3.Unity",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The Legend of Sword and Fairy 3 (仙剑奇侠传三) & The Legend of Sword and Fairy 3 Gaiden: Wenqing Pian (仙剑奇侠传三外传：问情篇) re-implementation using C#/Unity"
+  },
+  {
+    "title": "Trx",
+    "creator": "LostArtefacts",
+    "year": "2021",
+    "genre": "Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes",
+    "license": "GPL-3.0",
+    "source": "https://github.com/LostArtefacts/TRX",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes"
+  },
+  {
+    "title": "Opengamepadui",
+    "creator": "ShadowBlip",
+    "year": "2022",
+    "genre": "Open source gamepad-native game launcher and overlay",
+    "license": "GPL-3.0",
+    "source": "https://github.com/ShadowBlip/OpenGamepadUI",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Open source gamepad-native game launcher and overlay"
+  },
+  {
+    "title": "Much Assembly Required",
+    "creator": "simon987",
+    "year": "2017",
+    "genre": "Assembly programming game",
+    "license": "GPL-3.0",
+    "source": "https://github.com/simon987/Much-Assembly-Required",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Assembly programming game"
+  },
+  {
+    "title": "Mudlet",
+    "creator": "Mudlet",
+    "year": "2013",
+    "genre": "⚔️ A cross-platform, open source, and super fast MUD client with scripting in Lua",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Mudlet/Mudlet",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "⚔️ A cross-platform, open source, and super fast MUD client with scripting in Lua"
+  },
+  {
+    "title": "Osu Winello",
+    "creator": "NelloKudo",
+    "year": "2022",
+    "genre": "osu! stable installer for Linux with patched wine-osu and other nice features 8)",
+    "license": "GPL-3.0",
+    "source": "https://github.com/NelloKudo/osu-winello",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "osu! stable installer for Linux with patched wine-osu and other nice features 8)"
+  },
+  {
+    "title": "Antimine Android",
+    "creator": "lucasnlm",
+    "year": "2020",
+    "genre": "Antimine is an open source minesweeper-like puzzle game.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/lucasnlm/antimine-android",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Antimine is an open source minesweeper-like puzzle game."
+  },
+  {
+    "title": "Autoactions",
+    "creator": "Codectory",
+    "year": "2020",
+    "genre": "Application-based actions to change Windows settings ( display, audio) or run any program or action",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Codectory/AutoActions",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Application-based actions to change Windows settings ( display, audio) or run any program or action"
+  },
+  {
+    "title": "Opsu",
+    "creator": "itdelatrisu",
+    "year": "2014",
+    "genre": "opsu! ~ an open-source osu! client",
+    "license": "GPL-3.0",
+    "source": "https://github.com/itdelatrisu/opsu",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "opsu! ~ an open-source osu! client"
+  },
+  {
+    "title": "Doomretro",
+    "creator": "bradharding",
+    "year": "2013",
+    "genre": "The classic, refined DOOM source port. For Windows PC.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/bradharding/doomretro",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The classic, refined DOOM source port. For Windows PC."
+  },
+  {
+    "title": "Gallery",
+    "creator": "Steve245270533",
+    "year": "2023",
+    "genre": "Digital exhibition project developed based on three.js.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Steve245270533/gallery",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Digital exhibition project developed based on three.js."
+  },
+  {
+    "title": "Questarr",
+    "creator": "Doezer",
+    "year": "2025",
+    "genre": "Questarr is an *Arr-inspired game manager that helps you discover, track, and automatically download the games you want.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Doezer/Questarr",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Questarr is an *Arr-inspired game manager that helps you discover, track, and automatically download the games you want."
+  },
+  {
+    "title": "Vangers",
+    "creator": "KranX",
+    "year": "2014",
+    "genre": "The video game that combines elements of the racing and role-playing genres.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/KranX/Vangers",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The video game that combines elements of the racing and role-playing genres."
+  },
+  {
+    "title": "Azuriom",
+    "creator": "Azuriom",
+    "year": "2020",
+    "genre": "Azuriom is a complete open-source web solution for game servers. Enjoy dozens of extensions for endless possibilities. Already trusted by over 1,800 servers totaling more than two ",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Azuriom/Azuriom",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Azuriom is a complete open-source web solution for game servers. Enjoy dozens of extensions for endless possibilities. Already trusted by over 1,800 servers totaling more than two million users."
+  },
+  {
+    "title": "Jazz2 Native",
+    "creator": "deathkiller",
+    "year": "2022",
+    "genre": "🎮 · Jazz² Resurrection: Native C++ reimplementation of Jazz Jackrabbit 2",
+    "license": "GPL-3.0",
+    "source": "https://github.com/deathkiller/jazz2-native",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🎮 · Jazz² Resurrection: Native C++ reimplementation of Jazz Jackrabbit 2"
+  },
+  {
+    "title": "Etlegacy",
+    "creator": "etlegacy",
+    "year": "2020",
+    "genre": "ET: Legacy is an open source project based on the code of Wolfenstein: Enemy Territory which was released in 2010 under the terms of the GPLv3 license.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/etlegacy/etlegacy",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "ET: Legacy is an open source project based on the code of Wolfenstein: Enemy Territory which was released in 2010 under the terms of the GPLv3 license."
+  },
+  {
+    "title": "Switchemumoddownloader",
+    "creator": "amakvana",
+    "year": "2021",
+    "genre": "SwitchEmuModDownloader - A Cross-Platform One-Click Games Mod Downloader for Switch emulators. Formerly YuzuModDownloader.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/amakvana/SwitchEmuModDownloader",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "SwitchEmuModDownloader - A Cross-Platform One-Click Games Mod Downloader for Switch emulators. Formerly YuzuModDownloader."
+  },
+  {
+    "title": "Open Builder",
+    "creator": "Hopson97",
+    "year": "2019",
+    "genre": "Open  \"Minecraft-like\" game with multiplayer support and Lua scripting support for the both client and server",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Hopson97/open-builder",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Open  \"Minecraft-like\" game with multiplayer support and Lua scripting support for the both client and server"
+  },
+  {
+    "title": "Interplanetary Postal Service",
+    "creator": "s-macke",
+    "year": "2018",
+    "genre": "Lunar lander type game with computational fluid dynamics",
+    "license": "GPL-3.0",
+    "source": "https://github.com/s-macke/Interplanetary-Postal-Service",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Lunar lander type game with computational fluid dynamics"
+  },
+  {
+    "title": "Stuntrally",
+    "creator": "stuntrally",
+    "year": "2011",
+    "genre": "NOTE: development in stuntrally3 repo. 3D racing game based on VDrift and OGRE with own Track Editor. The main repository with Stunt Rally 2.x sources and data.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/stuntrally/stuntrally",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "NOTE: development in stuntrally3 repo. 3D racing game based on VDrift and OGRE with own Track Editor. The main repository with Stunt Rally 2.x sources and data."
+  },
+  {
+    "title": "Twintaillauncher",
+    "creator": "TwintailTeam",
+    "year": "2025",
+    "genre": "A multi-platform launcher for your anime games.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/TwintailTeam/TwintailLauncher",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A multi-platform launcher for your anime games."
+  },
+  {
+    "title": "Openfodder",
+    "creator": "OpenFodder",
+    "year": "2012",
+    "genre": "Open Fodder: An open source port of Cannon Fodder",
+    "license": "GPL-3.0",
+    "source": "https://github.com/OpenFodder/openfodder",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Open Fodder: An open source port of Cannon Fodder"
+  },
+  {
+    "title": "Hourboostr",
+    "creator": "Ezzpify",
+    "year": "2015",
+    "genre": "Two programs for idling Steam game hours and trading cards",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Ezzpify/HourBoostr",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Two programs for idling Steam game hours and trading cards"
+  },
+  {
+    "title": "Jazz2",
+    "creator": "deathkiller",
+    "year": "2017",
+    "genre": "🎮 · Jazz² Resurrection: Open-source reimplementation of Jazz Jackrabbit 2",
+    "license": "GPL-3.0",
+    "source": "https://github.com/deathkiller/jazz2",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🎮 · Jazz² Resurrection: Open-source reimplementation of Jazz Jackrabbit 2"
+  },
+  {
+    "title": "Openpal3",
+    "creator": "dontpanic92",
+    "year": "2020",
+    "genre": "仙三开源版 - The efforts to create an open-source implementation of Chinese Paladin 3",
+    "license": "GPL-3.0",
+    "source": "https://github.com/dontpanic92/OpenPAL3",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "仙三开源版 - The efforts to create an open-source implementation of Chinese Paladin 3"
+  },
+  {
+    "title": "Minicraft Plus Revived",
+    "creator": "MinicraftPlus",
+    "year": "2017",
+    "genre": "Minicraft+, an extension of Notch's original minicraft project, with tons more features.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/MinicraftPlus/minicraft-plus-revived",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Minicraft+, an extension of Notch's original minicraft project, with tons more features."
+  },
+  {
+    "title": "Sightread",
+    "creator": "sightread",
+    "year": "2021",
+    "genre": "🎹 Learn to play piano",
+    "license": "GPL-3.0",
+    "source": "https://github.com/sightread/sightread",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🎹 Learn to play piano"
+  },
+  {
+    "title": "Bakabase",
+    "creator": "anobaka",
+    "year": "2021",
+    "genre": "A local media manager for all types of files. 二次元老司机专用的本地媒体文件管理器，支持管理和处理音视频、本子、图集、小说、哔哩哔哩视频、游戏甚至mod等各类资源，集成steam、DLsite、exhentai等平台。",
+    "license": "GPL-3.0",
+    "source": "https://github.com/anobaka/Bakabase",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A local media manager for all types of files. 二次元老司机专用的本地媒体文件管理器，支持管理和处理音视频、本子、图集、小说、哔哩哔哩视频、游戏甚至mod等各类资源，集成steam、DLsite、exhentai等平台。"
+  },
+  {
+    "title": "Rusted Ruins",
+    "creator": "garkimasera",
+    "year": "2018",
+    "genre": "Extensible open world rogue like game with pixel art. Players can explore the wilderness and ruins.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/garkimasera/rusted-ruins",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Extensible open world rogue like game with pixel art. Players can explore the wilderness and ruins."
+  },
+  {
+    "title": "D2Dx",
+    "creator": "bolrog",
+    "year": "2021",
+    "genre": "D2DX is a complete solution to make Diablo II run well on modern PCs, with high fps and better resolutions.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/bolrog/d2dx",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "D2DX is a complete solution to make Diablo II run well on modern PCs, with high fps and better resolutions."
+  },
+  {
+    "title": "Dino3D",
+    "creator": "Priler",
+    "year": "2020",
+    "genre": "🦖 Google Chrome T-Rex Run! in 3D (WebGL experiment)",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Priler/dino3d",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🦖 Google Chrome T-Rex Run! in 3D (WebGL experiment)"
+  },
+  {
+    "title": "Savestate",
+    "creator": "Matteo842",
+    "year": "2025",
+    "genre": "Free open-source game save backup manager for Windows & Linux. Drag & drop a launcher shortcut to set up a game; auto-finds saves for Steam, Epic, GOG and 28+ emulators (RetroArch,",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Matteo842/SaveState",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Free open-source game save backup manager for Windows & Linux. Drag & drop a launcher shortcut to set up a game; auto-finds saves for Steam, Epic, GOG and 28+ emulators (RetroArch, Dolphin, Yuzu...). Desktop shortcuts for one-click backup, zip rotation, optional cloud sync."
+  },
+  {
+    "title": "Suroi",
+    "creator": "HasangerGames",
+    "year": "2023",
+    "genre": "An open-source 2D battle royale game inspired by surviv.io. Work in progress.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/HasangerGames/suroi",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open-source 2D battle royale game inspired by surviv.io. Work in progress."
+  },
+  {
+    "title": "Openkeeper",
+    "creator": "tonihele",
+    "year": "2014",
+    "genre": "Dungeon Keeper II remake",
+    "license": "GPL-3.0",
+    "source": "https://github.com/tonihele/OpenKeeper",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Dungeon Keeper II remake"
+  },
+  {
+    "title": "Autobleem",
+    "creator": "autobleem",
+    "year": "2018",
+    "genre": "AutoBleem -  Alternative to BleemSync/BootMenu, C++ based, GameScanner and Updater for Playstation Classic",
+    "license": "GPL-3.0",
+    "source": "https://github.com/autobleem/AutoBleem",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "AutoBleem -  Alternative to BleemSync/BootMenu, C++ based, GameScanner and Updater for Playstation Classic"
+  },
+  {
+    "title": "Arccreate",
+    "creator": "Arcthesia",
+    "year": "2022",
+    "genre": "Community based rhythm game editor and player made with Unity.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Arcthesia/ArcCreate",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Community based rhythm game editor and player made with Unity."
+  },
+  {
+    "title": "Launchpad",
+    "creator": "Nihlus",
+    "year": "2014",
+    "genre": "An open-source game launcher for your games",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Nihlus/Launchpad",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open-source game launcher for your games"
+  },
+  {
+    "title": "Circuit Artist",
+    "creator": "lets-all-be-stupid-forever",
+    "year": "2024",
+    "genre": "Circuit Artist is a digital circuit drawing and simulation game.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/lets-all-be-stupid-forever/circuit-artist",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Circuit Artist is a digital circuit drawing and simulation game."
+  },
+  {
+    "title": "Tic Tac Toe Minimax",
+    "creator": "Cledersonbc",
+    "year": "2017",
+    "genre": "Minimax is a AI algorithm.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Cledersonbc/tic-tac-toe-minimax",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Minimax is a AI algorithm."
+  },
+  {
+    "title": "Umoria",
+    "creator": "dungeons-of-moria",
+    "year": "2016",
+    "genre": "Moria: a roguelike Dungeon Crawler game | Umoria Source Code",
+    "license": "GPL-3.0",
+    "source": "https://github.com/dungeons-of-moria/umoria",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Moria: a roguelike Dungeon Crawler game | Umoria Source Code"
+  },
+  {
+    "title": "Magarena",
+    "creator": "magarena",
+    "year": "2014",
+    "genre": "Magarena is a single-player fantasy card game played against a computer opponent.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/magarena/magarena",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Magarena is a single-player fantasy card game played against a computer opponent."
+  },
+  {
+    "title": "Lockstepserver",
+    "creator": "byebyebruce",
+    "year": "2018",
+    "genre": "golang版帧同步服务器",
+    "license": "GPL-3.0",
+    "source": "https://github.com/byebyebruce/lockstepserver",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "golang版帧同步服务器"
+  },
+  {
+    "title": "Lgs Helper",
+    "creator": "SpenserCai",
+    "year": "2023",
+    "genre": "Help you easily run games on SteamDeck, Ubuntu Linux distributions, including but not limited to: localization, unlocking DLC, etc.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/SpenserCai/LGS-Helper",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Help you easily run games on SteamDeck, Ubuntu Linux distributions, including but not limited to: localization, unlocking DLC, etc."
+  },
+  {
+    "title": "Rotten Soup",
+    "creator": "Larkenx",
+    "year": "2017",
+    "genre": "A roguelike built with Vue, Vuetify, Tiled, rot.js, and PixiJS! Playable at https://rotten-soup.larkenx.me",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Larkenx/Rotten-Soup",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A roguelike built with Vue, Vuetify, Tiled, rot.js, and PixiJS! Playable at https://rotten-soup.larkenx.me"
+  },
+  {
+    "title": "Colonize",
+    "creator": "indiv0",
+    "year": "2014",
+    "genre": "A Dwarf Fortress/Rimworld-like game written in Rust",
+    "license": "GPL-3.0",
+    "source": "https://github.com/indiv0/colonize",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Dwarf Fortress/Rimworld-like game written in Rust"
+  },
+  {
+    "title": "Cavex",
+    "creator": "xtreme8000",
+    "year": "2019",
+    "genre": "Project to recreate your favourite block game for the Wii (Beta 1.7.3)",
+    "license": "GPL-3.0",
+    "source": "https://github.com/xtreme8000/CavEX",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Project to recreate your favourite block game for the Wii (Beta 1.7.3)"
+  },
+  {
+    "title": "Iw4X Client",
+    "creator": "iw4x",
+    "year": "2023",
+    "genre": "Multiplayer client for Call of Duty: Modern Warfare 2 (2009)",
+    "license": "GPL-3.0",
+    "source": "https://github.com/iw4x/iw4x-client",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Multiplayer client for Call of Duty: Modern Warfare 2 (2009)"
+  },
+  {
+    "title": "Aimyolo",
+    "creator": "Aa-bN",
+    "year": "2023",
+    "genre": "AI外挂——基于YOLOv5的射击类游戏瞄准辅助。An AI plug-in - targeting aid for shooting games based on YOLOv5. (AI自瞄, FPS类游戏适用, 附CSGO专用模型, AI cheating, only for learning)",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Aa-bN/AimYolo",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "AI外挂——基于YOLOv5的射击类游戏瞄准辅助。An AI plug-in - targeting aid for shooting games based on YOLOv5. (AI自瞄, FPS类游戏适用, 附CSGO专用模型, AI cheating, only for learning)"
+  },
+  {
+    "title": "Travianz",
+    "creator": "Shadowss",
+    "year": "2019",
+    "genre": "Travian T3.6 with user-configurable features (enable/disable).",
+    "license": "GPL-3.0",
+    "source": "https://github.com/Shadowss/TravianZ",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Travian T3.6 with user-configurable features (enable/disable)."
+  },
+  {
+    "title": "Dota2Ai",
+    "creator": "adam3q",
+    "year": "2017",
+    "genre": "Ranked Matchmaking AI: An improved Dota2 AI based on Valve's default AI. Has more than 3 million subscribers on Steam.",
+    "license": "GPL-3.0",
+    "source": "https://github.com/adam3q/dota2ai",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Ranked Matchmaking AI: An improved Dota2 AI based on Valve's default AI. Has more than 3 million subscribers on Steam."
+  },
+  {
+    "title": "Carp",
+    "creator": "carp-lang",
+    "year": "2016",
+    "genre": "A statically typed lisp, without a GC, for real-time applications.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/carp-lang/Carp",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A statically typed lisp, without a GC, for real-time applications."
+  },
+  {
+    "title": "Games",
+    "creator": "CharlesPikachu",
+    "year": "2018",
+    "genre": "Games: Create interesting games in pure python.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/CharlesPikachu/Games",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Games: Create interesting games in pure python."
+  },
+  {
+    "title": "K8Sgames",
+    "creator": "rohitg00",
+    "year": "2026",
+    "genre": "Learn Kubernetes by playing. Deploy pods, fix CrashLoopBackOff, type real kubectl commands: 3D browser game, no install needed.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/rohitg00/k8sgames",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Learn Kubernetes by playing. Deploy pods, fix CrashLoopBackOff, type real kubectl commands: 3D browser game, no install needed."
+  },
+  {
+    "title": "Floppybird",
+    "creator": "nebez",
+    "year": "2014",
+    "genre": "in case you missed the hype 🐥",
+    "license": "Apache-2.0",
+    "source": "https://github.com/nebez/floppybird",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "in case you missed the hype 🐥"
+  },
+  {
+    "title": "Xboxkeyboardmouse",
+    "creator": "fqlx",
+    "year": "2016",
+    "genre": "Keyboard and mouse for Xbox One streaming on Windows",
+    "license": "Apache-2.0",
+    "source": "https://github.com/fqlx/XboxKeyboardMouse",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Keyboard and mouse for Xbox One streaming on Windows"
+  },
+  {
+    "title": "Recirq",
+    "creator": "quantumlib",
+    "year": "2020",
+    "genre": "Python modules for quantum computing applications and experiments using Cirq. Research using Cirq!",
+    "license": "Apache-2.0",
+    "source": "https://github.com/quantumlib/ReCirq",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Python modules for quantum computing applications and experiments using Cirq. Research using Cirq!"
+  },
+  {
+    "title": "Falken",
+    "creator": "google-research",
+    "year": "2021",
+    "genre": "Falken provides developers with a service that allows them to train AI that can play their games",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google-research/falken",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Falken provides developers with a service that allows them to train AI that can play their games"
+  },
+  {
+    "title": "Android Jigsaw Puzzle",
+    "creator": "jpaulynice",
+    "year": "2013",
+    "genre": "Android app that allows you to draw anything and turn it into a jigsaw puzzle.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/jpaulynice/android-jigsaw-puzzle",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Android app that allows you to draw anything and turn it into a jigsaw puzzle."
+  },
+  {
+    "title": "Steam Icon Fix",
+    "creator": "brotherjie-win",
+    "year": "2023",
+    "genre": "Fix missing icons for Steam games and apps. 修复Steam创建的桌面快捷方式丢失(白图标)的异常情况。",
+    "license": "Apache-2.0",
+    "source": "https://github.com/brotherjie-win/steam-icon-fix",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Fix missing icons for Steam games and apps. 修复Steam创建的桌面快捷方式丢失(白图标)的异常情况。"
+  },
+  {
+    "title": "Trivia Knowledge",
+    "creator": "sarveshchavan7",
+    "year": "2017",
+    "genre": "Trivia knowledge is a fun trivia game in which players have to guess the answers of questions by filling the answers boxes with correct letters.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/sarveshchavan7/Trivia-Knowledge",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Trivia knowledge is a fun trivia game in which players have to guess the answers of questions by filling the answers boxes with correct letters."
+  },
+  {
+    "title": "Cachedshadowmaps",
+    "creator": "aivclab",
+    "year": "2020",
+    "genre": "Cached Shadow Map Solution for Unity",
+    "license": "Apache-2.0",
+    "source": "https://github.com/aivclab/CachedShadowMaps",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Cached Shadow Map Solution for Unity"
+  },
+  {
+    "title": "Chilibowlflash",
+    "creator": "CBGamesdev",
+    "year": "2021",
+    "genre": "Flash Games, Emulated Games and various HTML games on their own webpages. Making it easy to embed right onto your website!",
+    "license": "Apache-2.0",
+    "source": "https://github.com/CBGamesdev/chilibowlflash",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Flash Games, Emulated Games and various HTML games on their own webpages. Making it easy to embed right onto your website!"
+  },
+  {
+    "title": "Lumios",
+    "creator": "FritzCohen",
+    "year": "2023",
+    "genre": "LumiOS, an online OS that is built off of React+Typescript and can be run statically.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/FritzCohen/LumiOS",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "LumiOS, an online OS that is built off of React+Typescript and can be run statically."
+  },
+  {
+    "title": "Ecs Pattern",
+    "creator": "ikvk",
+    "year": "2022",
+    "genre": "ECS pattern (Entity Component System) for creating games on python",
+    "license": "Apache-2.0",
+    "source": "https://github.com/ikvk/ecs_pattern",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "ECS pattern (Entity Component System) for creating games on python"
+  },
+  {
+    "title": "Home",
+    "creator": "houselearning",
+    "year": "2025",
+    "genre": ":electron: Human-first learning. Bite-sized lessons that actually stick.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/houselearning/home",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": ":electron: Human-first learning. Bite-sized lessons that actually stick."
+  },
+  {
+    "title": "Playground",
+    "creator": "abhiTamrakar",
+    "year": "2018",
+    "genre": "programmatic games, just for fun",
+    "license": "Apache-2.0",
+    "source": "https://github.com/abhiTamrakar/playground",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "programmatic games, just for fun"
+  },
+  {
+    "title": "Hypackellite1.Github.Io",
+    "creator": "hypackellite1",
+    "year": "2024",
+    "genre": "Hypackel Lite is back! If you fork please star",
+    "license": "Apache-2.0",
+    "source": "https://github.com/hypackellite1/hypackellite1.github.io",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Hypackel Lite is back! If you fork please star"
+  },
+  {
+    "title": "Genai Quickstart",
+    "creator": "googleforgames",
+    "year": "2023",
+    "genre": "Google for Games Generative AI Quickstart",
+    "license": "Apache-2.0",
+    "source": "https://github.com/googleforgames/GenAI-quickstart",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Google for Games Generative AI Quickstart"
+  },
+  {
+    "title": "Flutter Implicit Animations",
+    "creator": "rodydavis",
+    "year": "2022",
+    "genre": "Flutter animations every frame",
+    "license": "Apache-2.0",
+    "source": "https://github.com/rodydavis/flutter_implicit_animations",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Flutter animations every frame"
+  },
+  {
+    "title": "Maps4Cim",
+    "creator": "klamann",
+    "year": "2013",
+    "genre": "maps4cim - a real world map generator for CiM 2",
+    "license": "Apache-2.0",
+    "source": "https://github.com/klamann/maps4cim",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "maps4cim - a real world map generator for CiM 2"
+  },
+  {
+    "title": "Roguelike Procedual Cave Generator",
+    "creator": "AdamWhiteHat",
+    "year": "2014",
+    "genre": "A procedurally generated, cave-like dungeon/map creator for rogue-like games using the cellular automata method. During its development, I solved a common/limiting problem with thi",
+    "license": "Apache-2.0",
+    "source": "https://github.com/AdamWhiteHat/Roguelike-Procedual-Cave-Generator",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A procedurally generated, cave-like dungeon/map creator for rogue-like games using the cellular automata method. During its development, I solved a common/limiting problem with this algorithm that might explain why it is not more commonly implemented in such games."
+  },
+  {
+    "title": "Shortstories",
+    "creator": "ricknout",
+    "year": "2017",
+    "genre": "Interactive stories told through App Shortcuts and Notifications",
+    "license": "Apache-2.0",
+    "source": "https://github.com/ricknout/shortstories",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Interactive stories told through App Shortcuts and Notifications"
+  },
+  {
+    "title": "Comment Game Controller",
+    "creator": "maddox05",
+    "year": "2023",
+    "genre": "Plays games from user inputted live stream comments!",
+    "license": "Apache-2.0",
+    "source": "https://github.com/maddox05/Comment-Game-Controller",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Plays games from user inputted live stream comments!"
+  },
+  {
+    "title": "Ns Shaft",
+    "creator": "iPel",
+    "year": "2017",
+    "genre": "An imitation of the NS-SHAFT game, which also named as \"是男人就下一百层\" or \"小朋友下樓梯\"",
+    "license": "Apache-2.0",
+    "source": "https://github.com/iPel/NS-SHAFT",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An imitation of the NS-SHAFT game, which also named as \"是男人就下一百层\" or \"小朋友下樓梯\""
+  },
+  {
+    "title": "Piano Tiles Clone",
+    "creator": "amirisback",
+    "year": "2021",
+    "genre": "Game Piano Tiles Clone (Android Studio) - Kotlin and Java",
+    "license": "Apache-2.0",
+    "source": "https://github.com/amirisback/piano-tiles-clone",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Game Piano Tiles Clone (Android Studio) - Kotlin and Java"
+  },
+  {
+    "title": "Stepcovnet",
+    "creator": "cpuguy96",
+    "year": "2019",
+    "genre": "Deep Learning to Create StepMania SM FIles",
+    "license": "Apache-2.0",
+    "source": "https://github.com/cpuguy96/StepCOVNet",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Deep Learning to Create StepMania SM FIles"
+  },
+  {
+    "title": "Capybaraadventure",
+    "creator": "revenkogrisha",
+    "year": "2023",
+    "genre": "Endless game about Capybaras for Android & Web made with Unity",
+    "license": "Apache-2.0",
+    "source": "https://github.com/revenkogrisha/CapybaraAdventure",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Endless game about Capybaras for Android & Web made with Unity"
+  },
+  {
+    "title": "Mankind",
+    "creator": "rsaz",
+    "year": "2020",
+    "genre": "CDGD01 - Community Driven Game Development",
+    "license": "Apache-2.0",
+    "source": "https://github.com/rsaz/mankind",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "CDGD01 - Community Driven Game Development"
+  },
+  {
+    "title": "Nebula X",
+    "creator": "Nebula-X-Development",
+    "year": "2025",
+    "genre": "(DONT FORK. FORK THE NEBULA-X SITE REPO INSTEAD FOR UPDATES CODE!) Nebula-x is a brand new modern proxy powered by ultraviolet. its is one of the most advanced and fast proxies out",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Nebula-X-Development/Nebula-X",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "(DONT FORK. FORK THE NEBULA-X SITE REPO INSTEAD FOR UPDATES CODE!) Nebula-x is a brand new modern proxy powered by ultraviolet. its is one of the most advanced and fast proxies out there with a very smooth and sleek design"
+  },
+  {
+    "title": "Tamagotchi",
+    "creator": "YarikHrabovets",
+    "year": "2021",
+    "genre": "Tamagotchi game using python.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/YarikHrabovets/tamagotchi",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Tamagotchi game using python."
+  },
+  {
+    "title": "Pakinspector",
+    "creator": "rvost",
+    "year": "2025",
+    "genre": "Viewer and extractor for Arma Reforger .pak files",
+    "license": "Apache-2.0",
+    "source": "https://github.com/rvost/PakInspector",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Viewer and extractor for Arma Reforger .pak files"
+  },
+  {
+    "title": "Cardano Unity",
+    "creator": "fivebinaries",
+    "year": "2022",
+    "genre": "Cardano games assets for Unity",
+    "license": "Apache-2.0",
+    "source": "https://github.com/fivebinaries/cardano-unity",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Cardano games assets for Unity"
+  },
+  {
+    "title": "Monkey Falsify",
+    "creator": "supermonkeycat",
+    "year": "2024",
+    "genre": "Imitates Go Guardian whilst harboring an unblocker (star this repo)",
+    "license": "Apache-2.0",
+    "source": "https://github.com/supermonkeycat/monkey-falsify",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Imitates Go Guardian whilst harboring an unblocker (star this repo)"
+  },
+  {
+    "title": "Docker Schemaverse",
+    "creator": "frozenfoxx",
+    "year": "2020",
+    "genre": "Docker container for running Schemaverse Schemaverse for Docker",
+    "license": "Apache-2.0",
+    "source": "https://github.com/frozenfoxx/docker-schemaverse",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Docker container for running Schemaverse Schemaverse for Docker"
+  },
+  {
+    "title": "Yanami Anna Greedysnake",
+    "creator": "HistoriaNonVult",
+    "year": "2025",
+    "genre": "Anna Yanami-Themed Musical Snake Game",
+    "license": "Apache-2.0",
+    "source": "https://github.com/HistoriaNonVult/Yanami-Anna-GreedySnake",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Anna Yanami-Themed Musical Snake Game"
+  },
+  {
+    "title": "Slope Game",
+    "creator": "Bigfoot9999",
+    "year": "2022",
+    "genre": "The original slope game! Fork this and run github pages to play, or use the link below. Created by Bigfoot's Game Shack. You can see a preview at  https://playslope.pages.dev",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Bigfoot9999/Slope-Game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The original slope game! Fork this and run github pages to play, or use the link below. Created by Bigfoot's Game Shack. You can see a preview at  https://playslope.pages.dev"
+  },
+  {
+    "title": "Assemblygames",
+    "creator": "Pradyuman7",
+    "year": "2018",
+    "genre": "These are the projects I made in x86-64/32/16 Assembly (Intel) during my Bachelor's course, Computer Organisation at TU Delft, just for fun.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Pradyuman7/AssemblyGames",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "These are the projects I made in x86-64/32/16 Assembly (Intel) during my Bachelor's course, Computer Organisation at TU Delft, just for fun."
+  },
+  {
+    "title": "Formulas Games",
+    "creator": "GuillaumeFalourd",
+    "year": "2021",
+    "genre": "Ritchie CLI formulas with games 👾",
+    "license": "Apache-2.0",
+    "source": "https://github.com/GuillaumeFalourd/formulas-games",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Ritchie CLI formulas with games 👾"
+  },
+  {
+    "title": "Temporal Fork",
+    "creator": "aivclab",
+    "year": "2020",
+    "genre": "Fork of Playdead's Temporal Anti Aliasing solution",
+    "license": "Apache-2.0",
+    "source": "https://github.com/aivclab/temporal_fork",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Fork of Playdead's Temporal Anti Aliasing solution"
+  },
+  {
+    "title": "Igdb",
+    "creator": "yurypcf",
+    "year": "2023",
+    "genre": "Rust IGDB API wrapper",
+    "license": "Apache-2.0",
+    "source": "https://github.com/yurypcf/igdb",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Rust IGDB API wrapper"
+  },
+  {
+    "title": "Singleton Implementation Unity",
+    "creator": "BharathVishal",
+    "year": "2018",
+    "genre": "A sample project explaining the usage of singleton object to hold global game state.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/BharathVishal/Singleton-Implementation-Unity",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A sample project explaining the usage of singleton object to hold global game state."
+  },
+  {
+    "title": "Wpf Parallax Scrolling Endless Runner Game",
+    "creator": "mooict",
+    "year": "2021",
+    "genre": "Create a simple parallax scrolling endless runner game in WPF and C# with Visual Studio.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/mooict/WPF-Parallax-Scrolling-Endless-Runner-Game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Create a simple parallax scrolling endless runner game in WPF and C# with Visual Studio."
+  },
+  {
+    "title": "Ts Floppybird",
+    "creator": "nebez",
+    "year": "2021",
+    "genre": "This time with TypeScript 🐥",
+    "license": "Apache-2.0",
+    "source": "https://github.com/nebez/ts-floppybird",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "This time with TypeScript 🐥"
+  },
+  {
+    "title": "Ensave Discord",
+    "creator": "ArikSquad",
+    "year": "2021",
+    "genre": "Legacy version of EnSave Discord bot. It has later been rewritten in TypeScript.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/ArikSquad/EnSave-Discord",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Legacy version of EnSave Discord bot. It has later been rewritten in TypeScript."
+  },
+  {
+    "title": "Io.Lol",
+    "creator": "iodotLOL",
+    "year": "2018",
+    "genre": "io.LOL | Official Website | Free 3D Multiplayer Browser .io Game",
+    "license": "Apache-2.0",
+    "source": "https://github.com/iodotLOL/io.lol",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "io.LOL | Official Website | Free 3D Multiplayer Browser .io Game"
+  },
+  {
+    "title": "Petrodash",
+    "creator": "NightFury-Supreme",
+    "year": "2025",
+    "genre": "PetroDash: A clean, customizable dashboard for managing your Pterodactyl servers.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/NightFury-Supreme/PetroDash",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "PetroDash: A clean, customizable dashboard for managing your Pterodactyl servers."
+  },
+  {
+    "title": "Wumpus World",
+    "creator": "erikphillips",
+    "year": "2017",
+    "genre": "A driver for the wumpus world which allows for students to create their own Wumpus World agent to navigate the cave.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/erikphillips/wumpus_world",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A driver for the wumpus world which allows for students to create their own Wumpus World agent to navigate the cave."
+  },
+  {
+    "title": "Exp Game",
+    "creator": "2kinc",
+    "year": "2019",
+    "genre": ":video_game: A text-based RPG game with an infinite world. By 2K inc. ------------ 🦆💩 ... darn ducks",
+    "license": "Apache-2.0",
+    "source": "https://github.com/2kinc/exp-game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": ":video_game: A text-based RPG game with an infinite world. By 2K inc. ------------ 🦆💩 ... darn ducks"
+  },
+  {
+    "title": "Pastpapergenie",
+    "creator": "xrompf",
+    "year": "2026",
+    "genre": "Video game",
+    "license": "Apache-2.0",
+    "source": "https://github.com/xrompf/PastPaperGenie",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": ""
+  },
+  {
+    "title": "Steam Id Converter",
+    "creator": "ElektroStudios",
+    "year": "2024",
+    "genre": "Desktop app for converting Steam account identifiers between their 32-bit and 64-bit formats.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/ElektroStudios/Steam-ID-Converter",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Desktop app for converting Steam account identifiers between their 32-bit and 64-bit formats."
+  },
+  {
+    "title": "Lasersandfeelings",
+    "creator": "jakehamilton",
+    "year": "2021",
+    "genre": "A web app for the game Lasers And Feelings",
+    "license": "Apache-2.0",
+    "source": "https://github.com/jakehamilton/lasersandfeelings",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A web app for the game Lasers And Feelings"
+  },
+  {
+    "title": "Cat Mario Remake",
+    "creator": "Maxim-Kovalenko",
+    "year": "2020",
+    "genre": "My remake of Cat Mario!",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Maxim-Kovalenko/cat-mario-remake",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "My remake of Cat Mario!"
+  },
+  {
+    "title": "Android Game 2048",
+    "creator": "amirisback",
+    "year": "2020",
+    "genre": "2048 Games",
+    "license": "Apache-2.0",
+    "source": "https://github.com/amirisback/android-game-2048",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "2048 Games"
+  },
+  {
+    "title": "Gamesjs",
+    "creator": "MiguelRolo",
+    "year": "2023",
+    "genre": "This repository contains several classic games, with basic programming (HTML, CSS and JS).",
+    "license": "Apache-2.0",
+    "source": "https://github.com/MiguelRolo/GamesJS",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "This repository contains several classic games, with basic programming (HTML, CSS and JS)."
+  },
+  {
+    "title": "3Dsworld2Fwo",
+    "creator": "Cracko298",
+    "year": "2024",
+    "genre": "Automatically Converts Minecraft Nintendo 3DS Worlds into an FWO Exploitable World, allows for Worlds to be loaded from a SDHC Card.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Cracko298/3DSWorld2FWO",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Automatically Converts Minecraft Nintendo 3DS Worlds into an FWO Exploitable World, allows for Worlds to be loaded from a SDHC Card."
+  },
+  {
+    "title": "Pgn Reader",
+    "creator": "PogSmok",
+    "year": "2024",
+    "genre": "Lightweight, blazingly fast (overly optimized) CLI for reading .pgn files",
+    "license": "Apache-2.0",
+    "source": "https://github.com/PogSmok/pgn-reader",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Lightweight, blazingly fast (overly optimized) CLI for reading .pgn files"
+  },
+  {
+    "title": "Acolyte",
+    "creator": "jbouder",
+    "year": "2025",
+    "genre": "Web app designed to assist frontend developers",
+    "license": "Apache-2.0",
+    "source": "https://github.com/jbouder/acolyte",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Web app designed to assist frontend developers"
+  },
+  {
+    "title": "Kotlin Dsa Projects",
+    "creator": "anandwana001",
+    "year": "2024",
+    "genre": "Data Structures and Algorithms in Kotlin by building small projects",
+    "license": "Apache-2.0",
+    "source": "https://github.com/anandwana001/Kotlin-DSA-Projects",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Data Structures and Algorithms in Kotlin by building small projects"
+  },
+  {
+    "title": "Strange Sea Before",
+    "creator": "ShrLeeKNsword",
+    "year": "2022",
+    "genre": "！[-简体中文-]！<异潮-前浪>是一款H5在线游戏，通过github网页发布，欢迎大家多多指教。可以点击下方<链接>跳转到网页。目前仅支持简体中文。我们会不断努力，感谢您的访问！ - - - - - - - - - - - - - - ！ [-English-]！<Strange_sea_before> is a H5 game online,publis",
+    "license": "Apache-2.0",
+    "source": "https://github.com/ShrLeeKNsword/strange_sea_before",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "！[-简体中文-]！<异潮-前浪>是一款H5在线游戏，通过github网页发布，欢迎大家多多指教。可以点击下方<链接>跳转到网页。目前仅支持简体中文。我们会不断努力，感谢您的访问！ - - - - - - - - - - - - - - ！ [-English-]！<Strange_sea_before> is a H5 game online,published though github webpage.Anyone is welcomed to give any advice.You can click the <link>below to jump to the webpage.Simplified Chinese game avaliable.Thanks or watching."
+  },
+  {
+    "title": "Reflect",
+    "creator": "tomwhite",
+    "year": "2023",
+    "genre": "An optical puzzle",
+    "license": "Apache-2.0",
+    "source": "https://github.com/tomwhite/reflect",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An optical puzzle"
+  },
+  {
+    "title": "Galaxy",
+    "creator": "cosmiccrew",
+    "year": "2023",
+    "genre": "Cosmic Crew: Galaxy is a 2d, class based gravity oriented fighting game.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/cosmiccrew/galaxy",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Cosmic Crew: Galaxy is a 2d, class based gravity oriented fighting game."
+  },
+  {
+    "title": "Chess But Better",
+    "creator": "Ido-Barnea",
+    "year": "2023",
+    "genre": "Chess But Better is chess, but with a few extra layers of complexity. Try playing the game at https://chess-but-better.onrender.com.",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Ido-Barnea/Chess-But-Better",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Chess But Better is chess, but with a few extra layers of complexity. Try playing the game at https://chess-but-better.onrender.com."
+  },
+  {
+    "title": "Capsule",
+    "creator": "itchio",
+    "year": "2016",
+    "genre": "🎬 Cross-platform hotkey short video capture for games",
+    "license": "GPL-2.0",
+    "source": "https://github.com/itchio/capsule",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🎬 Cross-platform hotkey short video capture for games"
+  },
+  {
+    "title": "Superproject",
+    "creator": "SamClassicPatch",
+    "year": "2022",
+    "genre": "A fan-made patch for Serious Sam Classics (The First Encounter and The Second Encounter).",
+    "license": "GPL-2.0",
+    "source": "https://github.com/SamClassicPatch/SuperProject",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A fan-made patch for Serious Sam Classics (The First Encounter and The Second Encounter)."
+  },
+  {
+    "title": "Xctvplayer",
+    "creator": "kjbaker-uk",
+    "year": "2021",
+    "genre": "xCloud player for Google Chromecast with Google TV",
+    "license": "GPL-2.0",
+    "source": "https://github.com/kjbaker-uk/xctvplayer",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "xCloud player for Google Chromecast with Google TV"
+  },
+  {
+    "title": "Ktx",
+    "creator": "QW-Group",
+    "year": "2014",
+    "genre": "KTX: a QuakeWorld server modification",
+    "license": "GPL-2.0",
+    "source": "https://github.com/QW-Group/ktx",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "KTX: a QuakeWorld server modification"
+  },
+  {
+    "title": "Freeciv Python",
+    "creator": "yashbonde",
+    "year": "2018",
+    "genre": "This is the learning environment for Freeciv 3.1 with python bindings for advancements in RL. This is the first project of it's kind in the world and will also be the most challeng",
+    "license": "GPL-2.0",
+    "source": "https://github.com/yashbonde/freeciv-python",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "This is the learning environment for Freeciv 3.1 with python bindings for advancements in RL. This is the first project of it's kind in the world and will also be the most challenging environment out there."
+  },
+  {
+    "title": "Platypus Os",
+    "creator": "Platypus-Tech",
+    "year": "2021",
+    "genre": "OS for pentesting, programming, and playing video games. Contributions welcome!",
+    "license": "GPL-2.0",
+    "source": "https://github.com/Platypus-Tech/platypus-os",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "OS for pentesting, programming, and playing video games. Contributions welcome!"
+  },
+  {
+    "title": "Subspaceserver",
+    "creator": "gigamon-dev",
+    "year": "2020",
+    "genre": "A zone server for the multiplayer game Subspace based on A Small Subspace Server.",
+    "license": "GPL-2.0",
+    "source": "https://github.com/gigamon-dev/SubspaceServer",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A zone server for the multiplayer game Subspace based on A Small Subspace Server."
+  },
+  {
+    "title": "Wizard Battle Arena",
+    "creator": "clementbera",
+    "year": "2017",
+    "genre": "This repository holds the code for the WizardBattleArena game.",
+    "license": "GPL-2.0",
+    "source": "https://github.com/clementbera/wizard-battle-arena",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "This repository holds the code for the WizardBattleArena game."
+  },
+  {
+    "title": "Tennis For Two",
+    "creator": "jasoneppink",
+    "year": "2018",
+    "genre": "a recreation of Tennis for Two (1958) for oscilloscope at Museum of the Moving Image",
+    "license": "GPL-2.0",
+    "source": "https://github.com/jasoneppink/Tennis-for-Two",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "a recreation of Tennis for Two (1958) for oscilloscope at Museum of the Moving Image"
+  },
+  {
+    "title": "Best Games Of All Time Data Based",
+    "creator": "andredarcie",
+    "year": "2015",
+    "genre": "🏆 Definite Best Games Of All Time Data Based by multiple sources",
+    "license": "GPL-2.0",
+    "source": "https://github.com/andredarcie/best-games-of-all-time-data-based",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🏆 Definite Best Games Of All Time Data Based by multiple sources"
+  },
+  {
+    "title": "Dressupzack",
+    "creator": "tonytins",
+    "year": "2018",
+    "genre": "An open source port of ZC's Dress Up, an old Flash game that I developed back in 2007.",
+    "license": "GPL-2.0",
+    "source": "https://github.com/tonytins/dressupzack",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open source port of ZC's Dress Up, an old Flash game that I developed back in 2007."
+  },
+  {
+    "title": "Button Masher 3D Alien Game",
+    "creator": "roymasad",
+    "year": "2021",
+    "genre": "Tapping button masher demo game, 50s Alien Retro, Unity 3D",
+    "license": "GPL-2.0",
+    "source": "https://github.com/roymasad/Button-Masher-3d-Alien-Game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Tapping button masher demo game, 50s Alien Retro, Unity 3D"
+  },
+  {
+    "title": "Tuxaqfh",
+    "creator": "malespiaut",
+    "year": "2022",
+    "genre": "A 3D search/explore game staring Tux the Linux Penguin and his girlfriend Gown as they solve problems and search a number of 3D levels for Golden Herring.",
+    "license": "GPL-2.0",
+    "source": "https://github.com/malespiaut/tuxaqfh",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A 3D search/explore game staring Tux the Linux Penguin and his girlfriend Gown as they solve problems and search a number of 3D levels for Golden Herring."
+  },
+  {
+    "title": "Retro Fred",
+    "creator": "8bitfred",
+    "year": "2023",
+    "genre": "Modern port of the classic ZX Spectrum videogame Fred",
+    "license": "GPL-2.0",
+    "source": "https://github.com/8bitfred/retro-fred",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Modern port of the classic ZX Spectrum videogame Fred"
+  },
+  {
+    "title": "Qonk",
+    "creator": "malespiaut",
+    "year": "2023",
+    "genre": "Fork and unofficial maintenance of Qonk.",
+    "license": "GPL-2.0",
+    "source": "https://github.com/malespiaut/qonk",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Fork and unofficial maintenance of Qonk."
+  },
+  {
+    "title": "Time Traverse ",
+    "creator": "UncleSmeik",
+    "year": "2025",
+    "genre": "This a a game I am making using RPG Maker MZ hoping for playtesters and bugfixers",
+    "license": "GPL-2.0",
+    "source": "https://github.com/UncleSmeik/Time-Traverse-",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "This a a game I am making using RPG Maker MZ hoping for playtesters and bugfixers"
+  },
+  {
+    "title": "Tokyozombie",
+    "creator": "SongDrop",
+    "year": "2025",
+    "genre": "Source code for Tokyo Zombie Arcade Game built with idtech3",
+    "license": "GPL-2.0",
+    "source": "https://github.com/SongDrop/tokyozombie",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Source code for Tokyo Zombie Arcade Game built with idtech3"
+  },
+  {
+    "title": "Etw64",
+    "creator": "pmgallardo",
+    "year": "2026",
+    "genre": "A documented and buildable distribution of the soccer game Eat the Whisle v3.6.",
+    "license": "GPL-2.0",
+    "source": "https://github.com/pmgallardo/etw64",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A documented and buildable distribution of the soccer game Eat the Whisle v3.6."
+  },
+  {
+    "title": "Sw Space Shooter",
+    "creator": "pwalig",
+    "year": "2025",
+    "genre": "3D space shooter video game running on Raspberry Pi",
+    "license": "GPL-2.0",
+    "source": "https://github.com/pwalig/SW-space-shooter",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "3D space shooter video game running on Raspberry Pi"
+  },
+  {
+    "title": "Mago Espacial",
+    "creator": "jeusmateo",
+    "year": "2021",
+    "genre": "Welcome to the repository with the most spaghetti-like code you can imagine.",
+    "license": "GPL-2.0",
+    "source": "https://github.com/jeusmateo/mago-espacial",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Welcome to the repository with the most spaghetti-like code you can imagine."
+  },
+  {
+    "title": "Librg",
+    "creator": "zpl-c",
+    "year": "2017",
+    "genre": "🚀  Making multi-player gamedev simpler since 2017",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/zpl-c/librg",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🚀  Making multi-player gamedev simpler since 2017"
+  },
+  {
+    "title": "Glumpy",
+    "creator": "glumpy",
+    "year": "2014",
+    "genre": "Python+Numpy+OpenGL: fast, scalable and beautiful scientific visualization",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/glumpy/glumpy",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Python+Numpy+OpenGL: fast, scalable and beautiful scientific visualization"
+  },
+  {
+    "title": "Tprpix",
+    "creator": "turesnake",
+    "year": "2018",
+    "genre": "a Cross-Platform, 2D Survival Sandbox Game Project.  Based on C++17/cmake/OpenGL/SQLite3.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/turesnake/tprPix",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "a Cross-Platform, 2D Survival Sandbox Game Project.  Based on C++17/cmake/OpenGL/SQLite3."
+  },
+  {
+    "title": "Scribble.Rs",
+    "creator": "scribble-rs",
+    "year": "2019",
+    "genre": "The free and privacy respecting pictionary game - Play at https://scribblers.bios-marcel.link",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/scribble-rs/scribble.rs",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The free and privacy respecting pictionary game - Play at https://scribblers.bios-marcel.link"
+  },
+  {
+    "title": "Flappy Fly Bird",
+    "creator": "eleev",
+    "year": "2018",
+    "genre": "🐦 Flappy Bird game reincarnation [GameplayKit, SpriteKit, iOS 12+].",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/eleev/flappy-fly-bird",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🐦 Flappy Bird game reincarnation [GameplayKit, SpriteKit, iOS 12+]."
+  },
+  {
+    "title": "Happyfuntimes",
+    "creator": "greggman",
+    "year": "2014",
+    "genre": "A System for creating 10-100+ player local games",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/greggman/HappyFunTimes",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A System for creating 10-100+ player local games"
+  },
+  {
+    "title": "The Tale",
+    "creator": "the-tale",
+    "year": "2011",
+    "genre": "Text-based Zero Player MMORPG [Russian language]",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/the-tale/the-tale",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Text-based Zero Player MMORPG [Russian language]"
+  },
+  {
+    "title": "Clashjs",
+    "creator": "javierbyte",
+    "year": "2015",
+    "genre": "Play by creating a javascript function to command your battleship.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/javierbyte/clashjs",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Play by creating a javascript function to command your battleship."
+  },
+  {
+    "title": "Dino Rush",
+    "creator": "jxv",
+    "year": "2018",
+    "genre": "🌋 Endless runner game",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/jxv/dino-rush",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🌋 Endless runner game"
+  },
+  {
+    "title": "Lambda Lantern",
+    "creator": "lettier",
+    "year": "2018",
+    "genre": "🧙 ‎‎ A 3D game about functional programming patterns. Uses PureScript Native, C++, and Panda3D.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/lettier/lambda-lantern",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🧙 ‎‎ A 3D game about functional programming patterns. Uses PureScript Native, C++, and Panda3D."
+  },
+  {
+    "title": "Ecs",
+    "creator": "zllangct",
+    "year": "2019",
+    "genre": "A Go-implementation of the ECS (Entity-Component-System), focus on the development of game server.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/zllangct/ecs",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Go-implementation of the ECS (Entity-Component-System), focus on the development of game server."
+  },
+  {
+    "title": "Sample Pop Pop Win",
+    "creator": "dart-lang",
+    "year": "2012",
+    "genre": "\"Pop, Pop, Win!\" is an implementation of Minesweeper in Dart.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/dart-lang/sample-pop_pop_win",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "\"Pop, Pop, Win!\" is an implementation of Minesweeper in Dart."
+  },
+  {
+    "title": "Dungeon",
+    "creator": "bernardosulzbach",
+    "year": "2014",
+    "genre": "Text-based open-world RPG made with Java",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/bernardosulzbach/dungeon",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Text-based open-world RPG made with Java"
+  },
+  {
+    "title": "Ophd",
+    "creator": "OutpostUniverse",
+    "year": "2018",
+    "genre": "OutpostHD - Open source remake of Sierra On-Line's Outpost",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/OutpostUniverse/OPHD",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "OutpostHD - Open source remake of Sierra On-Line's Outpost"
+  },
+  {
+    "title": "Void Space",
+    "creator": "ChrisPenner",
+    "year": "2018",
+    "genre": "Well-Typed Typing Tutor where you Type Types... in space... yup, you heard me",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/ChrisPenner/void-space",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Well-Typed Typing Tutor where you Type Types... in space... yup, you heard me"
+  },
+  {
+    "title": "Chess.Net",
+    "creator": "typedbyte",
+    "year": "2021",
+    "genre": "A chess game with a clean architecture and design, written in C#/WPF.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/typedbyte/Chess.NET",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A chess game with a clean architecture and design, written in C#/WPF."
+  },
+  {
+    "title": "Minitruco Android",
+    "creator": "chesterbr",
+    "year": "2010",
+    "genre": "A popular Brazilian card game (Truco) running on Android.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/chesterbr/minitruco-android",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A popular Brazilian card game (Truco) running on Android."
+  },
+  {
+    "title": "Ascii Runner",
+    "creator": "smallhadroncollider",
+    "year": "2018",
+    "genre": "An infinite runner in your terminal",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/smallhadroncollider/ascii-runner",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An infinite runner in your terminal"
+  },
+  {
+    "title": "Stickman 3D",
+    "creator": "stanislawfortonski",
+    "year": "2020",
+    "genre": "StickMan 3D: First Round | indie fighting game | C++ OpenGL",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/stanislawfortonski/StickMan-3D",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "StickMan 3D: First Round | indie fighting game | C++ OpenGL"
+  },
+  {
+    "title": "Minecraft Python",
+    "creator": "pythonengineer",
+    "year": "2022",
+    "genre": "Minecraft: Python Edition. A recreation of each old Minecraft version in Python that focuses on total accuracy.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/pythonengineer/minecraft-python",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Minecraft: Python Edition. A recreation of each old Minecraft version in Python that focuses on total accuracy."
+  },
+  {
+    "title": "Starlight",
+    "creator": "robrix",
+    "year": "2019",
+    "genre": "spaceships in space",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/robrix/starlight",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "spaceships in space"
+  },
+  {
+    "title": "Lambdacube Quake3",
+    "creator": "lambdacube3d",
+    "year": "2014",
+    "genre": "Quake 3 map viewer in Haskell using LambdaCube 3D",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/lambdacube3d/lambdacube-quake3",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Quake 3 map viewer in Haskell using LambdaCube 3D"
+  },
+  {
+    "title": "Haskell Tic Tac Toe",
+    "creator": "dnikolovv",
+    "year": "2019",
+    "genre": "A multiplayer web real-time implementation of the famous Tic Tac Toe game in Haskell.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/dnikolovv/haskell-tic-tac-toe",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A multiplayer web real-time implementation of the famous Tic Tac Toe game in Haskell."
+  },
+  {
+    "title": "Kotla",
+    "creator": "jackyef",
+    "year": "2022",
+    "genre": "Kota (city; in Indonesian) guessing game, inspired by Katla",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/jackyef/kotla",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Kota (city; in Indonesian) guessing game, inspired by Katla"
+  },
+  {
+    "title": "Space Truckers",
+    "creator": "jelster",
+    "year": "2020",
+    "genre": "A game of getting stuff from Point A to Point B... IN SPAAAACCE!",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/jelster/space-truckers",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A game of getting stuff from Point A to Point B... IN SPAAAACCE!"
+  },
+  {
+    "title": "Msx Rpg",
+    "creator": "SaffronCR",
+    "year": "2019",
+    "genre": "A Dungeon Crawler for the MSX2",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/SaffronCR/msx-rpg",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Dungeon Crawler for the MSX2"
+  },
+  {
+    "title": "Payton",
+    "creator": "sinanislekdemir",
+    "year": "2019",
+    "genre": "Payton! Kickstart any 3D OpenGL + GTK Ideas in a few seconds!",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/sinanislekdemir/payton",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Payton! Kickstart any 3D OpenGL + GTK Ideas in a few seconds!"
+  },
+  {
+    "title": "Native32Emu",
+    "creator": "AloysHF",
+    "year": "2026",
+    "genre": "A Native32 game emulator written in Rust.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/AloysHF/Native32Emu",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Native32 game emulator written in Rust."
+  },
+  {
+    "title": "Tango",
+    "creator": "rikito-ohnishi",
+    "year": "2022",
+    "genre": "単語推理ゲーム「ことのはたんご」",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/rikito-ohnishi/tango",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "単語推理ゲーム「ことのはたんご」"
+  },
+  {
+    "title": "Hs Quake 3",
+    "creator": "ocharles",
+    "year": "2017",
+    "genre": "Quake 3 map viewer written in Haskell",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/ocharles/hs-quake-3",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Quake 3 map viewer written in Haskell"
+  },
+  {
+    "title": "Hs Flatris",
+    "creator": "ptigwe",
+    "year": "2017",
+    "genre": "An implementation of Flatris using Haskell and Miso",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/ptigwe/hs-flatris",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An implementation of Flatris using Haskell and Miso"
+  },
+  {
+    "title": "Helpdesk",
+    "creator": "zakwarren",
+    "year": "2019",
+    "genre": "The helpdesk simulator is a simple, text-based adventure game where  you play as a new, bright-eyed IT helpdesk technician",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/zakwarren/helpdesk",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The helpdesk simulator is a simple, text-based adventure game where  you play as a new, bright-eyed IT helpdesk technician"
+  },
+  {
+    "title": "Getrickrolled",
+    "creator": "grypesc",
+    "year": "2018",
+    "genre": "Multiplayer, browser 2D shooting game written in Javascript.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/grypesc/getRickRolled",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Multiplayer, browser 2D shooting game written in Javascript."
+  },
+  {
+    "title": "Temple Trashers",
+    "creator": "hackerspace-ntnu",
+    "year": "2020",
+    "genre": "A couch co-op tower defense game developed by Hackerspace NTNU.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/hackerspace-ntnu/Temple-Trashers",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A couch co-op tower defense game developed by Hackerspace NTNU."
+  },
+  {
+    "title": "Rubiks",
+    "creator": "MWRuszczycky",
+    "year": "2018",
+    "genre": "3D-Rubik's cube simulator written in Haskell using Gloss",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/MWRuszczycky/rubiks",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "3D-Rubik's cube simulator written in Haskell using Gloss"
+  },
+  {
+    "title": "Spaceinvaders",
+    "creator": "ivanperez-keera",
+    "year": "2015",
+    "genre": "A Haskell game written in Yampa",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/ivanperez-keera/SpaceInvaders",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Haskell game written in Yampa"
+  },
+  {
+    "title": "Nuzlocke",
+    "creator": "diballesteros",
+    "year": "2021",
+    "genre": "Nuzlocke Tracker - online app to record and track your pokémon nuzlocke progress and encounters. The tracker supports all pokemon up to generation 8.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/diballesteros/nuzlocke",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Nuzlocke Tracker - online app to record and track your pokémon nuzlocke progress and encounters. The tracker supports all pokemon up to generation 8."
+  },
+  {
+    "title": "Dhackos",
+    "creator": "dimankiev",
+    "year": "2018",
+    "genre": "dHackOS (Hacker Simulator 2)",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/dimankiev/dhackos",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "dHackOS (Hacker Simulator 2)"
+  },
+  {
+    "title": "Oasis",
+    "creator": "goddtriffin",
+    "year": "2018",
+    "genre": "Realtime multiplayer .IO game written in nothing but JavaScript and Socket.IO.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/goddtriffin/Oasis",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Realtime multiplayer .IO game written in nothing but JavaScript and Socket.IO."
+  },
+  {
+    "title": "Eternagame.Org",
+    "creator": "eternagame",
+    "year": "2019",
+    "genre": "Website for the Eterna citizen science game",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/eternagame/eternagame.org",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Website for the Eterna citizen science game"
+  },
+  {
+    "title": "Solitaire",
+    "creator": "ambuc",
+    "year": "2017",
+    "genre": "🃏 CLI Solitaire in Haskell using Brick",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/ambuc/solitaire",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🃏 CLI Solitaire in Haskell using Brick"
+  },
+  {
+    "title": "Gym Alttp Gridworld",
+    "creator": "mtrazzi",
+    "year": "2018",
+    "genre": "A gym environment for Stuart Armstrong's model of a treacherous turn.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/mtrazzi/gym-alttp-gridworld",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A gym environment for Stuart Armstrong's model of a treacherous turn."
+  },
+  {
+    "title": "Ever Changing Caves",
+    "creator": "Lukvargen",
+    "year": "2021",
+    "genre": "a game written in C using gunslinger",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/Lukvargen/ever-changing-caves",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "a game written in C using gunslinger"
+  },
+  {
+    "title": "Boxdash",
+    "creator": "LiquidatorCoder",
+    "year": "2020",
+    "genre": "A Simple Endless Hyper Casual Game made using Flame & Flutter!",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/LiquidatorCoder/boxdash",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Simple Endless Hyper Casual Game made using Flame & Flutter!"
+  },
+  {
+    "title": "Bbbbbb",
+    "creator": "thales17",
+    "year": "2020",
+    "genre": "Simple game inspired by VVVVVV by distractionware",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/thales17/BBBBBB",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Simple game inspired by VVVVVV by distractionware"
+  },
+  {
+    "title": "Deppartprototypehentaiplaymod",
+    "creator": "Ljzd-PRO",
+    "year": "2024",
+    "genre": "Buttplug.io game mod for DeppartPrototype | 适配郊狼 3.0 DG-Lab-V3",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/Ljzd-PRO/DeppartPrototypeHentaiPlayMod",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Buttplug.io game mod for DeppartPrototype | 适配郊狼 3.0 DG-Lab-V3"
+  },
+  {
+    "title": "Dinorunnx",
+    "creator": "HarryPeach",
+    "year": "2019",
+    "genre": "Nintendo Switch port of the Chromium Dino Game",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/HarryPeach/DinoRunNX",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Nintendo Switch port of the Chromium Dino Game"
+  },
+  {
+    "title": "Vf2 Decomp",
+    "creator": "celsowm",
+    "year": "2026",
+    "genre": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/celsowm/vf2-decomp",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)"
+  },
+  {
+    "title": "Memoryalike",
+    "creator": "Bios-Marcel",
+    "year": "2020",
+    "genre": "A memory alike game for your terminal",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/Bios-Marcel/memoryalike",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A memory alike game for your terminal"
+  },
+  {
+    "title": "Betris",
+    "creator": "mlang",
+    "year": "2018",
+    "genre": "A horizontal version of tetris for braille display users",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/mlang/betris",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A horizontal version of tetris for braille display users"
+  },
+  {
+    "title": "Royal Ur",
+    "creator": "danaugrs",
+    "year": "2018",
+    "genre": "Ancient two-player strategy race board game",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/danaugrs/royal-ur",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Ancient two-player strategy race board game"
+  },
+  {
+    "title": "Flappybird",
+    "creator": "jxmked",
+    "year": "2023",
+    "genre": "Mimicking the old retro game FlappyBird but as a web app",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/jxmked/Flappybird",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Mimicking the old retro game FlappyBird but as a web app"
+  },
+  {
+    "title": "Etherboy Core",
+    "creator": "loomnetwork",
+    "year": "2018",
+    "genre": "Etherboy Game Smart Contract for Loom DAppChain",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/loomnetwork/etherboy-core",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Etherboy Game Smart Contract for Loom DAppChain"
+  },
+  {
+    "title": "Godot3 Dodge Haskell",
+    "creator": "SpartanEngineer",
+    "year": "2020",
+    "genre": "YourFirstGame with Godot and Haskell",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/SpartanEngineer/godot3-dodge-haskell",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "YourFirstGame with Godot and Haskell"
+  },
+  {
+    "title": "Hack 1.03",
+    "creator": "neozeed",
+    "year": "2022",
+    "genre": "The last hack, 1.03 from https://homepages.cwi.nl/~aeb/games/hack/hack.html",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/neozeed/hack-1.03",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The last hack, 1.03 from https://homepages.cwi.nl/~aeb/games/hack/hack.html"
+  },
+  {
+    "title": "T Rex Runner Game",
+    "creator": "devfolioco",
+    "year": "2025",
+    "genre": "Latest T-Rex Runner Game ES6 Source Code extracted from Chromium",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/devfolioco/t-rex-runner-game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Latest T-Rex Runner Game ES6 Source Code extracted from Chromium"
+  },
+  {
+    "title": "Gionnino9000",
+    "creator": "Gionnino9000",
+    "year": "2022",
+    "genre": "La nostra soluzione per la Tablut Challenge 2022 ♟️ (Fondamenti di Intelligenza Artificiale M)",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/Gionnino9000/Gionnino9000",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "La nostra soluzione per la Tablut Challenge 2022 ♟️ (Fondamenti di Intelligenza Artificiale M)"
+  },
+  {
+    "title": "Jme3 Artificial Intelligence",
+    "creator": "capdevon",
+    "year": "2023",
+    "genre": "A Navigation Mesh path-finding AI system",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/capdevon/jme3-artificial-intelligence",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A Navigation Mesh path-finding AI system"
+  },
+  {
+    "title": "Osu Beatmap To Mania Converter",
+    "creator": "HowieHz",
+    "year": "2024",
+    "genre": "Convert osu!standard(osu!std) to osu!mania",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/HowieHz/osu-beatmap-to-mania-converter",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Convert osu!standard(osu!std) to osu!mania"
+  },
+  {
+    "title": "Deckbuilder",
+    "creator": "myShoggoth",
+    "year": "2017",
+    "genre": "Deck building game simulator",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/myShoggoth/deckbuilder",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Deck building game simulator"
+  },
+  {
+    "title": "Galaga2.0",
+    "creator": "minhoolee",
+    "year": "2017",
+    "genre": "Graphical 2D arcade-style game with inspiration from Galaga, built with C++ and SFML",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/minhoolee/Galaga2.0",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Graphical 2D arcade-style game with inspiration from Galaga, built with C++ and SFML"
+  },
+  {
+    "title": "Fighter",
+    "creator": "ishaanSh06",
+    "year": "2022",
+    "genre": "A game inspired from Copter Royale",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/ishaanSh06/Fighter",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A game inspired from Copter Royale"
+  },
+  {
+    "title": "Vetovoima",
+    "creator": "klemola",
+    "year": "2022",
+    "genre": "vetovoima is an arcade game where you control gravity!",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/klemola/vetovoima",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "vetovoima is an arcade game where you control gravity!"
+  },
+  {
+    "title": "Word Chain Bot Indently",
+    "creator": "WrichikBasu",
+    "year": "2024",
+    "genre": "The Indently Discord server's very own word chain bot, now available PUBLICLY to be added to any server!!",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/WrichikBasu/word_chain_bot_indently",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The Indently Discord server's very own word chain bot, now available PUBLICLY to be added to any server!!"
+  },
+  {
+    "title": "Glossy Haskell Game",
+    "creator": "bergsans",
+    "year": "2020",
+    "genre": "Playing with Gloss. A small demo/game.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/bergsans/glossy-haskell-game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Playing with Gloss. A small demo/game."
+  },
+  {
+    "title": "Bike Wars",
+    "creator": "ohanhi",
+    "year": "2017",
+    "genre": "Two-player local multiplayer game with light bikes",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/ohanhi/bike-wars",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Two-player local multiplayer game with light bikes"
+  },
+  {
+    "title": "Swashrl",
+    "creator": "swashdev",
+    "year": "2017",
+    "genre": "Yet another open-source Roguelike",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/swashdev/SwashRL",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Yet another open-source Roguelike"
+  },
+  {
+    "title": "React Games",
+    "creator": "Tobie-Rathbun",
+    "year": "2024",
+    "genre": "The projects I am working on in React, including interactivity, design, 3D animations, Cloud based RESTful API usage",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/Tobie-Rathbun/React-Games",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The projects I am working on in React, including interactivity, design, 3D animations, Cloud based RESTful API usage"
+  },
+  {
+    "title": "Jme3 Maze",
+    "creator": "stephengold",
+    "year": "2015",
+    "genre": "Game: explore a randomly-generated 3-D maze with a Pharaonic-Egypt theme",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/stephengold/jme3-maze",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Game: explore a randomly-generated 3-D maze with a Pharaonic-Egypt theme"
+  },
+  {
+    "title": "Dragoncity",
+    "creator": "Torture-Element",
+    "year": "2022",
+    "genre": "2D RPG zelda like game made with pygame.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/Torture-Element/DragonCity",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "2D RPG zelda like game made with pygame."
+  },
+  {
+    "title": "Kfw The Game",
+    "creator": "AlexeyMalafeev",
+    "year": "2020",
+    "genre": "Kung-Fu World - a fun turn-based hot-seat role-playing game",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/AlexeyMalafeev/kfw-the-game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Kung-Fu World - a fun turn-based hot-seat role-playing game"
+  },
+  {
+    "title": "2048 Sms",
+    "creator": "grz0zrg",
+    "year": "2014",
+    "genre": "2048 - Simple puzzle game for the Sega Master System",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/grz0zrg/2048-SMS",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "2048 - Simple puzzle game for the Sega Master System"
+  },
+  {
+    "title": "Pokerface Flutter",
+    "creator": "codenameakshay",
+    "year": "2024",
+    "genre": "Pokerface is an AI assistant that helps you better play Poker, and win big.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/codenameakshay/pokerface-flutter",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Pokerface is an AI assistant that helps you better play Poker, and win big."
+  },
+  {
+    "title": "Project Forecast",
+    "creator": "yxbh",
+    "year": "2017",
+    "genre": "Experimental Risk of Rain clone.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/yxbh/Project-Forecast",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Experimental Risk of Rain clone."
+  },
+  {
+    "title": "Ultimatemaze",
+    "creator": "aishmittal",
+    "year": "2016",
+    "genre": "Unity 3D game which involves solving the maze by overcoming certain obstacles",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/aishmittal/UltimateMaze",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Unity 3D game which involves solving the maze by overcoming certain obstacles"
+  },
+  {
+    "title": "Fuga",
+    "creator": "Haskell-ITA",
+    "year": "2016",
+    "genre": "A simple mmo. Basically an excuse to experiment with STM and concurrency.",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/Haskell-ITA/fuga",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A simple mmo. Basically an excuse to experiment with STM and concurrency."
+  },
+  {
+    "title": "Phonecontrol",
+    "creator": "ishaanSh06",
+    "year": "2022",
+    "genre": "Video game",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/ishaanSh06/PhoneControl",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": ""
+  },
+  {
+    "title": "Lila",
+    "creator": "lichess-org",
+    "year": "2012",
+    "genre": "♞ lichess.org: the forever free, adless and open source chess server ♞",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/lichess-org/lila",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "♞ lichess.org: the forever free, adless and open source chess server ♞"
+  },
+  {
+    "title": "Citybound",
+    "creator": "citybound",
+    "year": "2016",
+    "genre": "A work-in-progress, open-source, multi-player city simulation game.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/citybound/citybound",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A work-in-progress, open-source, multi-player city simulation game."
+  },
+  {
+    "title": "Bytelegend",
+    "creator": "ByteLegend",
+    "year": "2021",
+    "genre": "Enjoy programming while playing a game.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/ByteLegend/ByteLegend",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Enjoy programming while playing a game."
+  },
+  {
+    "title": "Julius",
+    "creator": "bvschaik",
+    "year": "2017",
+    "genre": "An open source re-implementation of Caesar III",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/bvschaik/julius",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open source re-implementation of Caesar III"
+  },
+  {
+    "title": "Openfrontio",
+    "creator": "openfrontio",
+    "year": "2024",
+    "genre": "Online browser-based RTS game",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/openfrontio/OpenFrontIO",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Online browser-based RTS game"
+  },
+  {
+    "title": "Panel",
+    "creator": "pelican",
+    "year": "2024",
+    "genre": "Free, open source game server management panel built on Laravel and Docker.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/pelican/panel",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Free, open source game server management panel built on Laravel and Docker."
+  },
+  {
+    "title": "Tgstation",
+    "creator": "tgstation",
+    "year": "2012",
+    "genre": "The /tg/station branch of SS13.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/tgstation/tgstation",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The /tg/station branch of SS13."
+  },
+  {
+    "title": "Ancientbeast",
+    "creator": "FreezingMoon",
+    "year": "2011",
+    "genre": "The Turn Based Strategy Game/eSport. Master your beasts! 🐺",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/FreezingMoon/AncientBeast",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The Turn Based Strategy Game/eSport. Master your beasts! 🐺"
+  },
+  {
+    "title": "Dsh Tavern",
+    "creator": "flizzywine",
+    "year": "2026",
+    "genre": "基于DSH的Agent酒馆。类酒馆文字游戏Agent。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/flizzywine/dsh-tavern",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "基于DSH的Agent酒馆。类酒馆文字游戏Agent。兼容SillyTavern生态，人物卡直接导入就能玩。更快、更稳、更鲜活。所有模型都能用。手机也能玩。"
+  },
+  {
+    "title": "Hypersomnia",
+    "creator": "TeamHypersomnia",
+    "year": "2013",
+    "genre": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/TeamHypersomnia/Hypersomnia",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Multiplayer top-down shooter made from scratch in C++. Web version: https://play.hypersomnia.io Made in 🇵🇱"
+  },
+  {
+    "title": "Stalker Gamma",
+    "creator": "Grokitach",
+    "year": "2021",
+    "genre": "S.T.A.L.K.E.R. G.A.M.M.A. modpack for Anomaly",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Grokitach/Stalker_GAMMA",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "S.T.A.L.K.E.R. G.A.M.M.A. modpack for Anomaly"
+  },
+  {
+    "title": "Sotn Decomp",
+    "creator": "Xeeynamo",
+    "year": "2021",
+    "genre": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Xeeynamo/sotn-decomp",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)"
+  },
+  {
+    "title": "Game Save Manager",
+    "creator": "mcthesw",
+    "year": "2022",
+    "genre": "一个简单的游戏存档管理器",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/mcthesw/game-save-manager",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "一个简单的游戏存档管理器"
+  },
+  {
+    "title": "Reia",
+    "creator": "Quaint-Studios",
+    "year": "2019",
+    "genre": "RPG game action-adventure MMO built with Godot and Rust.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Quaint-Studios/Reia",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "RPG game action-adventure MMO built with Godot and Rust."
+  },
+  {
+    "title": "Xstreaming",
+    "creator": "Geocld",
+    "year": "2024",
+    "genre": "Open source Xbox streaming(remote play) client that allows you stream Xbox and play xCloud anytime, supporting Android/iOS/HarmonyOS.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Geocld/XStreaming",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Open source Xbox streaming(remote play) client that allows you stream Xbox and play xCloud anytime, supporting Android/iOS/HarmonyOS."
+  },
+  {
+    "title": "Darkflameserver",
+    "creator": "DarkflameUniverse",
+    "year": "2021",
+    "genre": "The main repository for the Darkflame Universe Server Emulator project.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/DarkflameUniverse/DarkflameServer",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The main repository for the Darkflame Universe Server Emulator project."
+  },
+  {
+    "title": "Peacock",
+    "creator": "thepeacockproject",
+    "year": "2022",
+    "genre": "The Peacock Project is a HITMAN™ World of Assassination trilogy server replacement.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/thepeacockproject/Peacock",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The Peacock Project is a HITMAN™ World of Assassination trilogy server replacement."
+  },
+  {
+    "title": "Glsmac",
+    "creator": "afwbkbc",
+    "year": "2023",
+    "genre": "Unofficial open-source OpenGL/SDL2 reimplementation of Sid Meier's Alpha Centauri ( + Alien Crossfire )",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/afwbkbc/glsmac",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Unofficial open-source OpenGL/SDL2 reimplementation of Sid Meier's Alpha Centauri ( + Alien Crossfire )"
+  },
+  {
+    "title": "Screeps",
+    "creator": "TooAngel",
+    "year": "2015",
+    "genre": "TooAngel NPC / bot / source code for screeps",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/TooAngel/screeps",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "TooAngel NPC / bot / source code for screeps"
+  },
+  {
+    "title": "Beammp",
+    "creator": "BeamMP",
+    "year": "2019",
+    "genre": "Bringing multiplayer to BeamNG.drive",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/BeamMP/BeamMP",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Bringing multiplayer to BeamNG.drive"
+  },
+  {
+    "title": "Massivedecks",
+    "creator": "Lattyware",
+    "year": "2015",
+    "genre": "A comedy party game for PC, mobile & chromecast.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Lattyware/massivedecks",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A comedy party game for PC, mobile & chromecast."
+  },
+  {
+    "title": "Mk48",
+    "creator": "SoftbearStudios",
+    "year": "2021",
+    "genre": "Mk48.io ship combat game (repository commits may lag behind game updates)",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/SoftbearStudios/mk48",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Mk48.io ship combat game (repository commits may lag behind game updates)"
+  },
+  {
+    "title": "Paradise",
+    "creator": "ParadiseSS13",
+    "year": "2014",
+    "genre": "Paradise Station's GitHub main repository.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/ParadiseSS13/Paradise",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Paradise Station's GitHub main repository."
+  },
+  {
+    "title": "Talemate",
+    "creator": "vegu-ai",
+    "year": "2023",
+    "genre": "Roleplay with AI with a focus on strong narration, consistent world and game state tracking.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/vegu-ai/talemate",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Roleplay with AI with a focus on strong narration, consistent world and game state tracking."
+  },
+  {
+    "title": "Lishogi",
+    "creator": "WandererXII",
+    "year": "2020",
+    "genre": "☗ lishogi.org: the forever free, adless and open source shogi server forked from lichess.org ☗",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/WandererXII/lishogi",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "☗ lishogi.org: the forever free, adless and open source shogi server forked from lichess.org ☗"
+  },
+  {
+    "title": "Sandbox",
+    "creator": "JMS55",
+    "year": "2020",
+    "genre": "A sand simulation game",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/JMS55/sandbox",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A sand simulation game"
+  },
+  {
+    "title": "Infinitechess.Org",
+    "creator": "Infinite-Chess",
+    "year": "2024",
+    "genre": "Infinite Chess Web Server",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Infinite-Chess/infinitechess.org",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Infinite Chess Web Server"
+  },
+  {
+    "title": "Lala",
+    "creator": "wyyadd",
+    "year": "2023",
+    "genre": "LaLa Trainers Launcher",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/wyyadd/LaLa",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "LaLa Trainers Launcher"
+  },
+  {
+    "title": "Vgstation13",
+    "creator": "vgstation-coders",
+    "year": "2013",
+    "genre": "Butts",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/vgstation-coders/vgstation13",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Butts"
+  },
+  {
+    "title": "Opendominion",
+    "creator": "OpenDominion",
+    "year": "2015",
+    "genre": "A text-based, persistent browser-based strategy game (PBBG) in a fantasy war setting",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/OpenDominion/OpenDominion",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A text-based, persistent browser-based strategy game (PBBG) in a fantasy war setting"
+  },
+  {
+    "title": "Client",
+    "creator": "corosolto",
+    "year": "2026",
+    "genre": "FPS satírico de navegador: 5 facções brasileiras caricatas, 44 personagens, 5 mapas e 26 armas — rounds e Capture the Flag contra bots, direto na aba, sem instalar nada. Three.js +",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/corosolto/client",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "FPS satírico de navegador: 5 facções brasileiras caricatas, 44 personagens, 5 mapas e 26 armas — rounds e Capture the Flag contra bots, direto na aba, sem instalar nada. Three.js + vanilla JS, zero build. Gerado em par com agentes de IA (Claude, Kimi, Codex/GPT, GLM) — AI generated & AI friendly."
+  },
+  {
+    "title": "Crownicles",
+    "creator": "Crownicles",
+    "year": "2018",
+    "genre": "A textual adventure game",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Crownicles/Crownicles",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A textual adventure game"
+  },
+  {
+    "title": "Cider",
+    "creator": "oatear",
+    "year": "2022",
+    "genre": "Card IDE (CIDEr) - Design game cards using HTML/Handlebars, CSS, and tabular data",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/oatear/cider",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Card IDE (CIDEr) - Design game cards using HTML/Handlebars, CSS, and tabular data"
+  },
+  {
+    "title": "Allure",
+    "creator": "AllureOfTheStars",
+    "year": "2010",
+    "genre": "Allure of the Stars is a near-future Sci-Fi roguelike and tactical squad combat game written in Haskell; please offer feedback, e.g., after trying out the web frontend version at",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/AllureOfTheStars/Allure",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Allure of the Stars is a near-future Sci-Fi roguelike and tactical squad combat game written in Haskell; please offer feedback, e.g., after trying out the web frontend version at"
+  },
+  {
+    "title": "Beestation Hornet",
+    "creator": "BeeStation",
+    "year": "2018",
+    "genre": "99.95% station. 0.05% bees",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/BeeStation/BeeStation-Hornet",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "99.95% station. 0.05% bees"
+  },
+  {
+    "title": "Beammp Server",
+    "creator": "BeamMP",
+    "year": "2020",
+    "genre": "Server for the multiplayer mod BeamMP for BeamNG.drive",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/BeamMP/BeamMP-Server",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Server for the multiplayer mod BeamMP for BeamNG.drive"
+  },
+  {
+    "title": "Rogule.Com",
+    "creator": "chr15m",
+    "year": "2022",
+    "genre": "A dungeon a day keeps the Balrog away",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/chr15m/rogule.com",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A dungeon a day keeps the Balrog away"
+  },
+  {
+    "title": "Pillage First Ask Questions Later",
+    "creator": "jurerotar",
+    "year": "2022",
+    "genre": "Open-source, single-player Travian alternative inspired by Travian T4 and Travian Kingdoms",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/jurerotar/Pillage-First-Ask-Questions-Later",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Open-source, single-player Travian alternative inspired by Travian T4 and Travian Kingdoms"
+  },
+  {
+    "title": "Terragov Marine Corps",
+    "creator": "tgstation",
+    "year": "2018",
+    "genre": "TGMC: TerraGov Marine Corps, a SS13 mod",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/tgstation/TerraGov-Marine-Corps",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "TGMC: TerraGov Marine Corps, a SS13 mod"
+  },
+  {
+    "title": "Open Historia",
+    "creator": "Open-Historia",
+    "year": "2026",
+    "genre": "An open source alternative to Pax Historia",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Open-Historia/open-historia",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open source alternative to Pax Historia"
+  },
+  {
+    "title": "Kiomet",
+    "creator": "SoftbearStudios",
+    "year": "2023",
+    "genre": "Kiomet.com real-time strategy game (repository commits may lag behind game updates)",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/SoftbearStudios/kiomet",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Kiomet.com real-time strategy game (repository commits may lag behind game updates)"
+  },
+  {
+    "title": "Cmss13",
+    "creator": "cmss13-devs",
+    "year": "2021",
+    "genre": "Contains the code for CM-SS13",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/cmss13-devs/cmss13",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Contains the code for CM-SS13"
+  },
+  {
+    "title": "Rise Of Legions",
+    "creator": "BrokenGamesUG",
+    "year": "2020",
+    "genre": "Rise of Legions is a hybrid of MOBA, tower defense and deckbuilding - with fast-paced, easy-to-pickup tug-of-war strategy. Play solo or bring a friend for co-op or 2v2, collect car",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/BrokenGamesUG/rise-of-legions",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Rise of Legions is a hybrid of MOBA, tower defense and deckbuilding - with fast-paced, easy-to-pickup tug-of-war strategy. Play solo or bring a friend for co-op or 2v2, collect cards, build your deck and crush your enemies."
+  },
+  {
+    "title": "Ricochlime",
+    "creator": "adil192",
+    "year": "2023",
+    "genre": "Satisfying monster shooter",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/adil192/ricochlime",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Satisfying monster shooter"
+  },
+  {
+    "title": "Aurora.3",
+    "creator": "Aurorastation",
+    "year": "2015",
+    "genre": "The code for Aurorastation's new base, forked from Baystation12.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Aurorastation/Aurora.3",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The code for Aurorastation's new base, forked from Baystation12."
+  },
+  {
+    "title": "Tauceticlassic",
+    "creator": "TauCetiStation",
+    "year": "2016",
+    "genre": "Франкенштейн жив",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/TauCetiStation/TauCetiClassic",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Франкенштейн жив"
+  },
+  {
+    "title": "Unispyserver",
+    "creator": "GameProgressive",
+    "year": "2018",
+    "genre": "An Open source GameSpy emulator written in Python",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/GameProgressive/UniSpyServer",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An Open source GameSpy emulator written in Python"
+  },
+  {
+    "title": "Phicommunity",
+    "creator": "yuameshi",
+    "year": "2022",
+    "genre": "A community driven project to make a game like phigros.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/yuameshi/PhiCommunity",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A community driven project to make a game like phigros."
+  },
+  {
+    "title": "Kaya",
+    "creator": "kaya-go",
+    "year": "2025",
+    "genre": "Play, study, and analyze Go — free & open-source app with AI analysis and board recognition from photos",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/kaya-go/kaya",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Play, study, and analyze Go — free & open-source app with AI analysis and board recognition from photos"
+  },
+  {
+    "title": "Shiptest",
+    "creator": "shiptest-ss13",
+    "year": "2021",
+    "genre": "The Shiptest Codebase",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/shiptest-ss13/Shiptest",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The Shiptest Codebase"
+  },
+  {
+    "title": "Nsv13",
+    "creator": "BeeStation",
+    "year": "2019",
+    "genre": "NSV13, a Ship-to-ship Combat SS13 Server",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/BeeStation/NSV13",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "NSV13, a Ship-to-ship Combat SS13 Server"
+  },
+  {
+    "title": "Hypnagonia",
+    "creator": "db0",
+    "year": "2021",
+    "genre": "Therapy through Nightmares",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/db0/hypnagonia",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Therapy through Nightmares"
+  },
+  {
+    "title": "Dose Response",
+    "creator": "tryjumping",
+    "year": "2016",
+    "genre": "Dose Response is a roguelike where you play an addict. Avoid the dangers threatening your mind and body while desperately looking for the next fix.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/tryjumping/dose-response",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Dose Response is a roguelike where you play an addict. Avoid the dangers threatening your mind and body while desperately looking for the next fix."
+  },
+  {
+    "title": "Onyxbay",
+    "creator": "ChaoticOnyx",
+    "year": "2018",
+    "genre": "Main repository with actual Space Station 13 sources. Branch of Baystation 12.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/ChaoticOnyx/OnyxBay",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Main repository with actual Space Station 13 sources. Branch of Baystation 12."
+  },
+  {
+    "title": "Mqreawakened",
+    "creator": "FeroxFoxxo",
+    "year": "2023",
+    "genre": "An open source emulation for the backend of MQ's servers, written from scratch with love!",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/FeroxFoxxo/MQReawakened",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An open source emulation for the backend of MQ's servers, written from scratch with love!"
+  },
+  {
+    "title": "Blackjack Strategy Simulator",
+    "creator": "AttackingOrDefending",
+    "year": "2024",
+    "genre": "🃏Blackjack Simulator: basic strategy generation, best move analysis, expected value (EV) calculation. With card counting, deviations & multiple rulesets. Multithreaded.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/AttackingOrDefending/Blackjack-Strategy-Simulator",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🃏Blackjack Simulator: basic strategy generation, best move analysis, expected value (EV) calculation. With card counting, deviations & multiple rulesets. Multithreaded."
+  },
+  {
+    "title": "Supertux Advance",
+    "creator": "KelvinShadewing",
+    "year": "2020",
+    "genre": "A SuperTux game made in Brux GDK with 16bit-style graphics.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/KelvinShadewing/supertux-advance",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A SuperTux game made in Brux GDK with 16bit-style graphics."
+  },
+  {
+    "title": "Bim",
+    "creator": "j-jorge",
+    "year": "2023",
+    "genre": "Bim! is a last-man-standing arcade online game for Android",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/j-jorge/bim",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Bim! is a last-man-standing arcade online game for Android"
+  },
+  {
+    "title": "Beammp Launcher",
+    "creator": "BeamMP",
+    "year": "2020",
+    "genre": "Official BeamMP Launcher",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/BeamMP/BeamMP-Launcher",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Official BeamMP Launcher"
+  },
+  {
+    "title": "Mem",
+    "creator": "oidoid",
+    "year": "2016",
+    "genre": "🤖 Proportional and monospaced sans light pixel font family.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/oidoid/mem",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "🤖 Proportional and monospaced sans light pixel font family."
+  },
+  {
+    "title": "Openmoonstone",
+    "creator": "joetsoi",
+    "year": "2016",
+    "genre": "Open source reimplementation of Moonstone: A Hard Day's Knight",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/joetsoi/OpenMoonstone",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Open source reimplementation of Moonstone: A Hard Day's Knight"
+  },
+  {
+    "title": "Ahafrog",
+    "creator": "yh2072",
+    "year": "2026",
+    "genre": "AhaFrog: Turn any learning material into playable mini-games. Self-hosted, bring your own model.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/yh2072/ahafrog",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "AhaFrog: Turn any learning material into playable mini-games. Self-hosted, bring your own model."
+  },
+  {
+    "title": "Playhex",
+    "creator": "playhex",
+    "year": "2022",
+    "genre": "⬣ Hex online board game ⬣",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/playhex/playhex",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "⬣ Hex online board game ⬣"
+  },
+  {
+    "title": "Brogue Android Port",
+    "creator": "bilgincoskun",
+    "year": "2019",
+    "genre": "Brogue Android Port",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/bilgincoskun/brogue-android-port",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Brogue Android Port"
+  },
+  {
+    "title": "Code Quality Game",
+    "creator": "mechero",
+    "year": "2015",
+    "genre": "A simple, gamified way to improve code quality using SonarQube.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/mechero/code-quality-game",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A simple, gamified way to improve code quality using SonarQube."
+  },
+  {
+    "title": "Ao Cliente",
+    "creator": "ao-libre",
+    "year": "2018",
+    "genre": "Client for Argentum Online",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/ao-libre/ao-cliente",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Client for Argentum Online"
+  },
+  {
+    "title": "Rustyhack Mmo",
+    "creator": "pbellchambers",
+    "year": "2021",
+    "genre": "An ASCII \"roguelike\" MMORPG / MUD written in rust (barebones).",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/pbellchambers/rustyhack-mmo",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "An ASCII \"roguelike\" MMORPG / MUD written in rust (barebones)."
+  },
+  {
+    "title": "Dauntless Builder Reforged",
+    "creator": "atomicptr",
+    "year": "2018",
+    "genre": "[Reforged Version] Create and share Dauntless builds with your friends!",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/atomicptr/dauntless-builder-reforged",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "[Reforged Version] Create and share Dauntless builds with your friends!"
+  },
+  {
+    "title": "Brickcraft",
+    "creator": "tetreum",
+    "year": "2020",
+    "genre": "Combining Lego like bricks + Minecraft buidling style in Unity.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/tetreum/brickcraft",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Combining Lego like bricks + Minecraft buidling style in Unity."
+  },
+  {
+    "title": "Bialjam17",
+    "creator": "czyzby",
+    "year": "2017",
+    "genre": ":dizzy: The game that won the BialJam'17 event",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/czyzby/bialjam17",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": ":dizzy: The game that won the BialJam'17 event"
+  },
+  {
+    "title": "Rhombus In The Rough",
+    "creator": "kiranandcode",
+    "year": "2023",
+    "genre": "A 2D RPG implemented in the Rhombus Racket dialect",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/kiranandcode/rhombus-in-the-rough",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A 2D RPG implemented in the Rhombus Racket dialect"
+  },
+  {
+    "title": "Togetherness",
+    "creator": "sjbrown",
+    "year": "2019",
+    "genre": "A virtual and 🕊liberated🕊 tabletop.  Make, play, and share your tabletop games with dice, cards, tokens, and more.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/sjbrown/togetherness",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A virtual and 🕊liberated🕊 tabletop.  Make, play, and share your tabletop games with dice, cards, tokens, and more."
+  },
+  {
+    "title": "Nuclearrt",
+    "creator": "nuclearrt",
+    "year": "2025",
+    "genre": "A fast, cross-platform runtime for Clickteam Fusion 2.5",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/nuclearrt/nuclearrt",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A fast, cross-platform runtime for Clickteam Fusion 2.5"
+  },
+  {
+    "title": "Ao Server",
+    "creator": "ao-libre",
+    "year": "2018",
+    "genre": "Server for Argentum Online",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/ao-libre/ao-server",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Server for Argentum Online"
+  },
+  {
+    "title": "Codle",
+    "creator": "ouuan",
+    "year": "2022",
+    "genre": "💻 Guess code like Wordle with AST nodes as letters 🌳",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/ouuan/codle",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "💻 Guess code like Wordle with AST nodes as letters 🌳"
+  },
+  {
+    "title": "Moogiwara",
+    "creator": "BAA-Studios",
+    "year": "2022",
+    "genre": "A multiplayer online browser ONE PIECE TCG simulator",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/BAA-Studios/MOOgiwara",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "A multiplayer online browser ONE PIECE TCG simulator"
+  },
+  {
+    "title": "Brux Gdk",
+    "creator": "KelvinShadewing",
+    "year": "2015",
+    "genre": "Free runtime and development kit using SDL and Squirrel",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/KelvinShadewing/brux-gdk",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Free runtime and development kit using SDL and Squirrel"
+  },
+  {
+    "title": "Wolfia",
+    "creator": "wolfiabot",
+    "year": "2016",
+    "genre": "Discord bot for Mafia / Werewolf and similar games",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/wolfiabot/Wolfia",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Discord bot for Mafia / Werewolf and similar games"
+  },
+  {
+    "title": "Kurve",
+    "creator": "SimonAlling",
+    "year": "2016",
+    "genre": "Achtung, die Kurve! in the browser",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/SimonAlling/kurve",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "Achtung, die Kurve! in the browser"
+  },
+  {
+    "title": "Unfairspinwheel",
+    "creator": "jim60105",
+    "year": "2023",
+    "genre": "The world is unfair, and so is our spin wheel. A spin wheel game that allow you to control the odds. (Vue.js)",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/jim60105/UnfairSpinWheel",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "The world is unfair, and so is our spin wheel. A spin wheel game that allow you to control the odds. (Vue.js)"
+  },
+  {
+    "title": "Foundation 19",
+    "creator": "Foundation-19",
+    "year": "2021",
+    "genre": "SCP themed version of SS13. Contains technical debt and legacy code.",
+    "license": "AGPL-3.0",
+    "source": "https://github.com/Foundation-19/Foundation-19",
+    "origin": "GitHub repository search (topic:game, licensed)",
+    "note": "SCP themed version of SS13. Contains technical debt and legacy code."
+  }
+]

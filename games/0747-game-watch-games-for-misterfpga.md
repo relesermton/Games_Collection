@@ -1,0 +1,33 @@
+# 0747 — Game & Watch games for MiSTerFPGA +
+
+> Free game catalog entry. Metadata only — no game files are bundled here.
+
+## Details
+
+| Field | Value |
+|---|---|
+| Title | Game & Watch games for MiSTerFPGA + |
+| Creator | lamarax |
+| Released | 2022 |
+| Genre | Video game |
+| License | Public Domain / CC0 |
+| Source | https://archive.org/details/gnw-games-plus |
+| Catalog source | Internet Archive |
+
+## Notes
+
+License URL: http://creativecommons.org/publicdomain/mark/1.0/
+
+## Credits
+
+All rights and credit for this game belong to **lamarax** and its
+contributors. The game is listed here under the license **Public Domain / CC0**.
+Verify the license at the source before reuse:
+
+- Source page: https://archive.org/details/gnw-games-plus
+
+This catalog entry was assembled from public metadata provided by Wikipedia and
+Wikidata (Wikimedia), the Internet Archive, and GitHub. See [CREDITS.md](../CREDITS.md)
+for full source attribution.
+
+[← Back to catalog](../CATALOG.md)
