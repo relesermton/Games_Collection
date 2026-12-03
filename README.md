@@ -9,6 +9,7 @@ release year, genre, license, source link, and a dedicated credits section.
 - **1000 game files** — `games/0001-….md` through `games/1000-….md`
 - **[CATALOG.md](CATALOG.md)** — searchable master index with links to all games
 - **[CREDITS.md](CREDITS.md)** — source attribution and licensing notes
+- **index.html / index.css** — browsable web front-end with search and filters
 - **scripts/** — the Python scripts that fetch data and generate the catalog
 - **data/** — raw JSON from each source
 
@@ -28,6 +29,7 @@ Wikidata (part of Wikimedia) supplies stable entity links for the Wikipedia entr
 python3 scripts/parse_wikipedia.py   # parse saved Wikipedia wikitext
 python3 scripts/fetch_sources.py     # refresh Wikimedia/Archive/GitHub data
 python3 scripts/generate_catalog.py  # write 1,000 files + catalog + credits
+python3 scripts/generate_site.py     # write index.html + index.css
 ```
 
 `parse_wikipedia.py` reads wikitext cached at `/tmp/opengames.json` and

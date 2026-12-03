@@ -26,6 +26,7 @@ Compiled automatically by `scripts/generate_catalog.py`. Regenerate with:
 python3 scripts/parse_wikipedia.py
 python3 scripts/fetch_sources.py
 python3 scripts/generate_catalog.py
+python3 scripts/generate_site.py
 ```
 
 ## Important note
